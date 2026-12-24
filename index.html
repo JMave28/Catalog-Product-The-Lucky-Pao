@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 
 <head>
@@ -1858,6 +1858,7 @@
         width: 100%;
       }
     }
+
     /* Visual Polish: Hollow Glow & Layered Shadows */
     .product-card,
     .feature-card,
@@ -1932,6 +1933,7 @@
     }
 
     @media (max-width: 600px) {
+
       .section-clover,
       .section-clover-cream {
         background-size: 220px auto;
@@ -2265,7 +2267,8 @@
     </ul>
     <div class="nav-actions">
       <a href="#catalog" class="btn btn-sage btn-sm" id="navOrderBtn">Order Now</a>
-      <button type="button" class="cart-nav-btn" id="openCartBtn" onclick="openCartDrawer()" aria-label="Keranjang Belanja" title="Keranjang Belanja">
+      <button type="button" class="cart-nav-btn" id="openCartBtn" onclick="openCartDrawer()"
+        aria-label="Keranjang Belanja" title="Keranjang Belanja">
         <i class="fa-solid fa-bag-shopping"></i>
         <span class="cart-badge hidden" id="cartBadgeCount">0</span>
       </button>
@@ -2443,12 +2446,16 @@
       <div class="cta-banner">
         <div class="section-eyebrow">Hubungi Kami</div>
         <h2>Siap Menikmati Hangatnya The Lucky Pao?</h2>
-        <p>Tanyakan menu favorit, cek ketersediaan hari ini, atau langsung pesan untuk keluarga dan hampers spesial Anda.</p>
+        <p>Tanyakan menu favorit, cek ketersediaan hari ini, atau langsung pesan untuk keluarga dan hampers spesial
+          Anda.</p>
         <div class="cta-actions">
-          <a id="ctaWaBtn" href="https://wa.me/6285860002827?text=Halo%20The%20Lucky%20Pao%2C%20saya%20ingin%20bertanya%20tentang%20menu%20dan%20pemesanan." target="_blank" rel="noopener noreferrer" class="btn btn-sage">
+          <a id="ctaWaBtn"
+            href="https://wa.me/6285860002827?text=Halo%20The%20Lucky%20Pao%2C%20saya%20ingin%20bertanya%20tentang%20menu%20dan%20pemesanan."
+            target="_blank" rel="noopener noreferrer" class="btn btn-sage">
             <i class="fa-brands fa-whatsapp"></i> Chat via WhatsApp
           </a>
-          <a id="ctaIgBtn" href="https://instagram.com/theluckypao" target="_blank" rel="noopener noreferrer" class="btn cta-btn-ig">
+          <a id="ctaIgBtn" href="https://instagram.com/theluckypao" target="_blank" rel="noopener noreferrer"
+            class="btn cta-btn-ig">
             <i class="fa-brands fa-instagram"></i> Kunjungi Instagram
           </a>
         </div>
@@ -2475,8 +2482,11 @@
       <div>
         <h3>Kontak</h3>
         <ul id="footerContactList">
-          <li><strong>WhatsApp:</strong> <a href="https://wa.me/6285860002827?text=Halo%20The%20Lucky%20Pao%2C%20saya%20ingin%20bertanya%20tentang%20menu%20dan%20pemesanan." target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">+62 858-6000-2827</a></li>
-          <li><strong>Instagram:</strong> <a href="https://instagram.com/theluckypao" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">@theluckypao</a></li>
+          <li><strong>WhatsApp:</strong> <a
+              href="https://wa.me/6285860002827?text=Halo%20The%20Lucky%20Pao%2C%20saya%20ingin%20bertanya%20tentang%20menu%20dan%20pemesanan."
+              target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">+62 858-6000-2827</a></li>
+          <li><strong>Instagram:</strong> <a href="https://instagram.com/theluckypao" target="_blank"
+              rel="noopener noreferrer" style="text-decoration:underline;">@theluckypao</a></li>
           <li><strong>Alamat:</strong> Jl. Melati Indah No. 28, BSD City, Tangerang</li>
           <li><strong>Jam Operasional:</strong> Senin - Minggu, 08:00 - 20:00 WIB</li>
         </ul>
@@ -2604,13 +2614,15 @@
     <div class="cart-body" id="cartBody"></div>
     <div class="cart-footer" id="cartFooter">
       <input type="text" id="cartCustomerName" placeholder="Nama Pemesan (opsional)" oninput="updateCartWaLink()" />
-      <textarea id="cartOrderNote" rows="2" placeholder="Catatan / Alamat singkat (opsional)" oninput="updateCartWaLink()"></textarea>
+      <textarea id="cartOrderNote" rows="2" placeholder="Catatan / Alamat singkat (opsional)"
+        oninput="updateCartWaLink()"></textarea>
       <div class="cart-total-row">
         <span>Total</span>
         <strong id="cartTotalVal">Rp 0</strong>
       </div>
       <div class="cart-footer-actions">
-        <a id="cartWaCheckoutBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">
+        <a id="cartWaCheckoutBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary"
+          style="width:100%;">
           <i class="fa-brands fa-whatsapp"></i> Pesan via WhatsApp
         </a>
         <button type="button" class="btn btn-outline btn-sm" onclick="clearCart()" style="width:100%;">
@@ -3928,7 +3940,7 @@
           </div>
           <div class="admin-card">
             <h3 style="margin-bottom:8px;">Import / Restore Backup JSON</h3>
-            <p style="margin-bottom:14px; font-size:0.9rem;">Pulihkan data produk, kategori, section, dan pengaturan dari file backup JSON sebelumnya.</p>
+            <p style="margin-bottogit initm:14px; font-size:0.9rem;">Pulihkan data produk, kategori, section, dan pengaturan dari file backup JSON sebelumnya.</p>
             <input type="file" id="importJsonFile" accept="application/json,.json" onchange="importJson(this)" />
           </div>
         `;
