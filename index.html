@@ -1,15 +1,22 @@
 <!DOCTYPE html>
 <html lang="id">
+<<<<<<< HEAD
 
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Lucky Pao — Artisan Bakery Catalog</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<<<<<<< HEAD
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
+=======
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <style>
     :root {
@@ -22,6 +29,7 @@
       --white: #FFFFFF;
       --shadow: 0 10px 30px rgba(23, 61, 50, 0.08);
       --radius: 18px;
+<<<<<<< HEAD
       --catalog-cols: 3;
       --font-heading: 'Playfair Display', serif;
       --font-body: 'Inter', sans-serif;
@@ -42,10 +50,19 @@
 
     body {
       font-family: var(--font-body);
+=======
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      font-family: 'Inter', sans-serif;
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.6;
       overflow-x: hidden;
+<<<<<<< HEAD
       background-image:
         linear-gradient(rgba(250, 250, 247, 0.78), rgba(250, 250, 247, 0.78)),
         url('clover-bg.jpg');
@@ -83,10 +100,25 @@
       background: linear-gradient(90deg, var(--accent), #d4e4cf);
       z-index: 1200;
       transition: width 0.1s linear;
+=======
+      background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23173D32' stroke-opacity='0.06' stroke-width='1.3'%3E%3Cpath d='M25 25c0-6 5-10 10-5 5-5 10-1 10 5 0 6-5 10-10 15-5-5-10-9-10-15z'/%3E%3Ccircle cx='90' cy='30' r='11'/%3E%3Ccircle cx='90' cy='30' r='4'/%3E%3Cpath d='M22 92c0-10 8-16 18-16s18 6 18 16H22z'/%3E%3Cpath d='M78 88c0-6 24-6 24 0v6H78z'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    h1, h2, h3, .font-serif { font-family: 'Playfair Display', serif; }
+    a { text-decoration: none; color: inherit; }
+    button, input, select, textarea { font-family: inherit; }
+
+    /* Scroll Progress Bar */
+    #scrollProgress {
+      position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+      background: linear-gradient(90deg, var(--accent), #d4e4cf);
+      z-index: 1200; transition: width 0.1s linear;
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     }
 
     /* Navbar */
     .navbar {
+<<<<<<< HEAD
       position: sticky;
       top: 0;
       z-index: 1000;
@@ -719,10 +751,214 @@
       text-align: center;
       font-size: 0.82rem;
       color: rgba(255, 255, 255, 0.68);
+=======
+      position: sticky; top: 0; z-index: 1000;
+      background: rgba(23, 61, 50, 0.96); backdrop-filter: blur(8px);
+      color: var(--white); padding: 14px 5%;
+      display: flex; align-items: center; justify-content: space-between;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: var(--secondary); color: var(--primary);
+      display: grid; place-items: center; font-size: 1rem;
+    }
+    .brand-text strong { display: block; font-family: 'Playfair Display', serif; font-size: 1.15rem; line-height: 1.1; }
+    .brand-text small { font-size: 0.65rem; letter-spacing: 1.4px; text-transform: uppercase; color: var(--accent); }
+    .nav-links { display: flex; list-style: none; gap: 28px; }
+    .nav-links a {
+      font-size: 0.92rem; font-weight: 500; position: relative; padding: 4px 0; transition: color 0.25s;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; left: 0; bottom: 0; width: 0; height: 2px;
+      background: var(--accent); transition: width 0.25s;
+    }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .icon-btn {
+      width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.22);
+      background: transparent; color: var(--white); cursor: pointer; display: grid; place-items: center;
+      transition: all 0.2s;
+    }
+    .icon-btn:hover { background: rgba(255,255,255,0.14); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 24px; border-radius: 999px; font-weight: 600; font-size: 0.9rem;
+      border: none; cursor: pointer; transition: all 0.25s;
+    }
+    .btn-primary { background: var(--primary); color: var(--white); }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(23,61,50,0.22); }
+    .btn-sage { background: var(--accent); color: var(--primary); }
+    .btn-sage:hover { filter: brightness(1.05); transform: translateY(-2px); }
+    .btn-outline { background: transparent; border: 1.5px solid var(--beige); color: var(--primary); }
+    .hero .btn-outline { border-color: rgba(255,255,255,0.5); color: var(--white); }
+    .btn-outline:hover { background: var(--secondary); }
+    .hero .btn-outline:hover { background: rgba(255,255,255,0.14); }
+    .btn-sm { padding: 8px 16px; font-size: 0.82rem; }
+
+    /* Hero Section */
+    .hero {
+      position: relative; padding: 84px 5%;
+      color: var(--white);
+      background: linear-gradient(125deg, rgba(23,61,50,0.88), rgba(23,61,50,0.68)),
+                  url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    }
+    .hero-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center;
+    }
+    .hero-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px; font-size: 0.75rem; letter-spacing: 1.2px;
+      text-transform: uppercase; background: rgba(245,240,230,0.18); color: var(--secondary);
+      margin-bottom: 18px;
+    }
+    .hero h1 { font-size: clamp(2.4rem, 4.8vw, 3.8rem); line-height: 1.12; margin-bottom: 18px; }
+    .hero h1 em { color: var(--accent); font-style: italic; }
+    .hero p { font-size: 1.02rem; color: rgba(255,255,255,0.9); max-width: 520px; margin-bottom: 28px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-card {
+      background: var(--secondary); color: var(--primary); border-radius: 28px;
+      aspect-ratio: 4/3; display: grid; place-items: center; overflow: hidden;
+      border: 4px solid rgba(255,255,255,0.6); box-shadow: 0 24px 50px rgba(0,0,0,0.22);
+    }
+    .hero-card img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-card .placeholder-text { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700; }
+
+    /* Marquee */
+    .marquee {
+      background: var(--primary); color: var(--secondary); overflow: hidden;
+      padding: 12px 0; border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .marquee-track {
+      display: flex; gap: 48px; width: max-content;
+      animation: marquee 26s linear infinite; font-size: 0.85rem; letter-spacing: 1px; text-transform: uppercase;
+    }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* Sections */
+    section { padding: 72px 5%; }
+    .section-inner { max-width: 1200px; margin: 0 auto; }
+    .section-eyebrow {
+      font-size: 0.78rem; text-transform: uppercase; letter-spacing: 2px;
+      color: #5d7265; font-weight: 700; margin-bottom: 8px;
+    }
+    .section-title { font-size: clamp(1.9rem, 3.2vw, 2.6rem); color: var(--primary); margin-bottom: 10px; }
+    .section-sub { color: #546058; max-width: 600px; margin-bottom: 28px; }
+
+    /* Catalog Controls */
+    .cat-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .cat-tab {
+      padding: 10px 20px; border-radius: 999px; border: 1.5px solid var(--beige);
+      background: var(--white); color: var(--primary); font-weight: 600; font-size: 0.88rem;
+      cursor: pointer; transition: all 0.22s;
+    }
+    .cat-tab:hover { border-color: var(--primary); }
+    .cat-tab.active { background: var(--primary); color: var(--white); border-color: var(--primary); }
+
+    .filter-bar {
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+      margin-bottom: 14px;
+    }
+    .filter-bar input, .filter-bar select {
+      padding: 10px 16px; border-radius: 999px; border: 1.5px solid var(--accent);
+      background-color: var(--white); color: var(--primary); font-size: 0.88rem; font-weight: 500;
+      outline: none; transition: all 0.2s;
+    }
+    .filter-bar input { flex: 1; min-width: 200px; }
+    .filter-bar select {
+      appearance: none; -webkit-appearance: none; padding-right: 36px; cursor: pointer;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23173D32' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right 14px center;
+    }
+    .filter-bar input:focus, .filter-bar select:focus {
+      border-color: var(--primary); box-shadow: 0 0 0 3px rgba(167,185,163,0.35);
+    }
+    .filter-bar option { background: var(--secondary); color: var(--primary); }
+    .filter-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 0.85rem; color: #546058; margin-bottom: 24px; }
+
+    /* Product Grid */
+    .product-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px;
+    }
+    .product-card {
+      background: var(--white); border-radius: var(--radius); overflow: hidden;
+      border: 1px solid var(--beige); box-shadow: var(--shadow);
+      display: flex; flex-direction: column;
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+      animation: fadeUp 0.35s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 36px rgba(23,61,50,0.14);
+      border-color: var(--accent);
+    }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .product-img-wrap {
+      position: relative; aspect-ratio: 4/3; background: var(--primary);
+      display: grid; place-items: center; color: var(--secondary); overflow: hidden; cursor: pointer;
+    }
+    .product-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+    .product-card:hover .product-img-wrap img { transform: scale(1.06); }
+    .p-badge {
+      position: absolute; top: 12px; left: 12px; z-index: 2;
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 5px 12px; border-radius: 999px; font-size: 0.72rem; font-weight: 700;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .product-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+    .product-cat { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.8px; color: #6B7B70; font-weight: 600; margin-bottom: 4px; }
+    .product-name { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--primary); margin-bottom: 6px; cursor: pointer; }
+    .product-desc { font-size: 0.86rem; color: #546058; margin-bottom: 14px; flex: 1; }
+    .product-footer { display: flex; align-items: center; justify-content: space-between; margin-top: auto; }
+    .product-price { font-size: 1.05rem; font-weight: 700; color: var(--primary); }
+
+    /* About Us Section */
+    .about-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+    .about-img-box {
+      background: var(--primary); border-radius: 24px; min-height: 320px; overflow: hidden;
+      display: grid; place-items: center; color: var(--secondary); box-shadow: var(--shadow);
+    }
+    .about-img-box img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Why Choose Us */
+    .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 24px; }
+    .feature-card {
+      background: var(--white); padding: 26px; border-radius: 18px;
+      border: 1px solid var(--beige); box-shadow: var(--shadow);
+    }
+    .feature-card i { font-size: 1.6rem; color: var(--primary); margin-bottom: 12px; }
+    .feature-card h3 { color: var(--primary); margin-bottom: 6px; font-size: 1.15rem; }
+    .feature-card p { font-size: 0.9rem; color: #546058; }
+
+    .hidden-section { display: none !important; }
+
+    /* Footer */
+    footer {
+      background: var(--primary); color: var(--white); padding: 56px 5% 24px;
+    }
+    .footer-grid {
+      max-width: 1200px; margin: 0 auto;
+      display: grid; grid-template-columns: 1.4fr 1fr 1.2fr; gap: 36px;
+    }
+    footer h3 { font-size: 1.15rem; margin-bottom: 14px; color: var(--secondary); }
+    footer p, footer li { font-size: 0.9rem; color: rgba(255,255,255,0.82); margin-bottom: 8px; }
+    footer ul { list-style: none; }
+    footer ul a:hover { color: var(--accent); }
+    .footer-bottom {
+      max-width: 1200px; margin: 36px auto 0; padding-top: 18px;
+      border-top: 1px solid rgba(255,255,255,0.14); text-align: center;
+      font-size: 0.82rem; color: rgba(255,255,255,0.68);
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     }
 
     /* Back to Top */
     #backToTop {
+<<<<<<< HEAD
       position: fixed;
       right: 24px;
       bottom: 24px;
@@ -817,10 +1053,47 @@
     .form-group textarea:focus {
       border-color: var(--primary);
       background: var(--white);
+=======
+      position: fixed; right: 24px; bottom: 24px; width: 44px; height: 44px;
+      border-radius: 50%; border: none; background: var(--primary); color: var(--white);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.22); cursor: pointer;
+      display: none; place-items: center; z-index: 950;
+    }
+    #backToTop.show { display: grid; }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(15, 28, 23, 0.65);
+      backdrop-filter: blur(4px); display: none; place-items: center;
+      padding: 20px; z-index: 1500;
+    }
+    .modal-backdrop.open { display: grid; }
+    .modal-box {
+      background: var(--white); color: var(--text); width: 100%; max-width: 460px;
+      border-radius: 22px; padding: 28px; box-shadow: 0 25px 60px rgba(0,0,0,0.28);
+      position: relative; max-height: 90vh; overflow-y: auto;
+    }
+    .modal-close {
+      position: absolute; top: 16px; right: 16px; width: 32px; height: 32px;
+      border-radius: 50%; border: none; background: var(--secondary); color: var(--primary);
+      cursor: pointer; font-weight: 700;
+    }
+
+    /* Forms */
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--primary); margin-bottom: 6px; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%; padding: 10px 14px; border-radius: 10px;
+      border: 1.5px solid var(--beige); background: #FAFAF7; color: var(--text); font-size: 0.9rem; outline: none;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: var(--primary); background: var(--white);
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     }
 
     /* Admin Dashboard Full Screen */
     #adminOverlay {
+<<<<<<< HEAD
       position: fixed;
       inset: 0;
       width: 100vw;
@@ -2245,12 +2518,88 @@
   </style>
 </head>
 
+=======
+      position: fixed; inset: 0; width: 100vw; height: 100vh;
+      background: var(--bg); z-index: 2000; display: none;
+    }
+    #adminOverlay.open { display: grid; grid-template-columns: 260px 1fr; }
+    .admin-sidebar {
+      background: var(--primary); color: var(--white); padding: 24px 16px;
+      overflow-y: auto; display: flex; flex-direction: column; gap: 4px;
+    }
+    .admin-sidebar h2 { font-size: 1.35rem; padding: 0 10px; }
+    .admin-sidebar .sub { font-size: 0.72rem; letter-spacing: 1.6px; text-transform: uppercase; color: var(--accent); padding: 0 10px 14px; border-bottom: 1px solid rgba(255,255,255,0.12); margin-bottom: 8px; }
+    .admin-group-label {
+      font-size: 0.68rem; letter-spacing: 1.4px; text-transform: uppercase;
+      color: var(--accent); opacity: 0.85; padding: 12px 12px 4px; font-weight: 700;
+    }
+    .admin-nav-btn {
+      display: flex; align-items: center; gap: 10px; width: 100%; text-align: left;
+      padding: 10px 12px; border-radius: 10px; border: none; background: transparent;
+      color: rgba(255,255,255,0.85); font-size: 0.88rem; font-weight: 500; cursor: pointer;
+      transition: all 0.2s;
+    }
+    .admin-nav-btn i { width: 18px; text-align: center; }
+    .admin-nav-btn:hover, .admin-nav-btn.active { background: rgba(255,255,255,0.14); color: var(--white); }
+    .admin-main { padding: 32px; overflow-y: auto; background: var(--bg); }
+    .stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 20px; }
+    .stat-card {
+      background: var(--white); padding: 22px; border-radius: 16px;
+      border: 1px solid var(--beige); box-shadow: var(--shadow);
+    }
+    .stat-card .num { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700; color: var(--primary); }
+    .admin-card {
+      background: var(--white); padding: 22px; border-radius: 16px;
+      border: 1px solid var(--beige); box-shadow: var(--shadow); margin-bottom: 20px;
+    }
+    .admin-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .admin-grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+    .switch-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 10px 12px; background: #FAFAF7; border: 1px solid var(--beige);
+      border-radius: 10px; margin-bottom: 10px; font-size: 0.9rem;
+    }
+    .badge-preview-box {
+      display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px;
+      border-radius: 999px; font-size: 0.76rem; font-weight: 600;
+    }
+    .preset-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .preset-btn {
+      padding: 5px 10px; border-radius: 999px; border: 1px solid var(--beige);
+      background: var(--secondary); color: var(--primary); font-size: 0.74rem; font-weight: 600; cursor: pointer;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--beige); }
+    th { color: var(--primary); font-weight: 700; }
+
+    /* Toast */
+    #toastMsg {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(20px);
+      background: var(--primary); color: var(--white); padding: 10px 22px; border-radius: 999px;
+      font-size: 0.86rem; font-weight: 600; opacity: 0; pointer-events: none;
+      transition: all 0.25s; z-index: 3000; box-shadow: 0 10px 25px rgba(0,0,0,0.22);
+    }
+    #toastMsg.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 960px) {
+      .hero-inner, .about-grid, .footer-grid, .admin-grid-2, .admin-grid-3 { grid-template-columns: 1fr; }
+      .product-grid, .features-grid, .stat-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+      #adminOverlay.open { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .product-grid, .features-grid, .stat-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
 <body>
   <div id="scrollProgress"></div>
 
   <!-- Navbar -->
   <nav class="navbar">
     <a href="#home" class="brand">
+<<<<<<< HEAD
       <div class="brand-icon" id="navBrandIcon"><i class="fa-solid fa-clover"></i></div>
       <div class="brand-text">
         <strong id="navStoreName">The Lucky Pao</strong>
@@ -2258,17 +2607,31 @@
       </div>
     </a>
     <ul class="nav-links" id="navLinks">
+=======
+      <div class="brand-icon"><i class="fa-solid fa-clover"></i></div>
+      <div class="brand-text">
+        <strong id="navStoreName">The Lucky Pao</strong>
+        <small>Artisan Bakery</small>
+      </div>
+    </a>
+    <ul class="nav-links">
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       <li><a href="#home">Home</a></li>
       <li><a href="#catalog">Catalog</a></li>
       <li><a href="#about">About Us</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="nav-actions">
+<<<<<<< HEAD
       <a href="#catalog" class="btn btn-sage btn-sm" id="navOrderBtn">Order Now</a>
       <button type="button" class="cart-nav-btn" id="openCartBtn" onclick="openCartDrawer()" aria-label="Keranjang Belanja" title="Keranjang Belanja">
         <i class="fa-solid fa-bag-shopping"></i>
         <span class="cart-badge hidden" id="cartBadgeCount">0</span>
       </button>
+=======
+      <a href="#catalog" class="btn btn-sage btn-sm">Order Now</a>
+      <button class="icon-btn" id="openAdminLoginBtn" title="Admin Dashboard"><i class="fa-solid fa-lock"></i></button>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     </div>
   </nav>
 
@@ -2277,14 +2640,25 @@
     <div class="hero-inner">
       <div>
         <div class="hero-pill"><i class="fa-solid fa-sparkles"></i> Freshly Baked Every Morning</div>
+<<<<<<< HEAD
         <h1 id="heroHeadline">A Little Happiness<br>in Every <em>Bite.</em></h1>
         <p id="heroSubtitle">Kehangatan bakpao kukus selembut awan, roti panggang artisan, dan donat kentang premium
           dari <strong>The Lucky Pao</strong> — dibuat penuh cinta tanpa pengawet.</p>
+=======
+        <h1 id="heroHeadline">A Little Happiness in Every <em>Bite.</em></h1>
+        <p id="heroSubtitle">Kehangatan bakpao kukus selembut awan, roti panggang artisan, dan donat kentang premium dari <strong>The Lucky Pao</strong> — dibuat penuh cinta tanpa pengawet.</p>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
         <div class="hero-btns">
           <a href="#catalog" class="btn btn-sage">Explore Our Catalog</a>
           <a href="#about" class="btn btn-outline">Our Story</a>
         </div>
       </div>
+<<<<<<< HEAD
+=======
+      <div class="hero-card" id="heroCard">
+        <span class="placeholder-text">The Lucky Pao</span>
+      </div>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     </div>
   </header>
 
@@ -2307,8 +2681,12 @@
     <div class="section-inner">
       <div class="section-eyebrow">Catalog</div>
       <h2 class="section-title">Semua Produk The Lucky Pao</h2>
+<<<<<<< HEAD
       <p class="section-sub">Jelajahi bakpao, roti, donat, dan kreasi karakter pilihan kami. Gunakan pencarian atau
         filter untuk menemukan favorit Anda.</p>
+=======
+      <p class="section-sub">Jelajahi bakpao, roti, donat, dan kreasi karakter pilihan kami. Gunakan pencarian atau filter untuk menemukan favorit Anda.</p>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
 
       <div class="cat-tabs" id="catTabs"></div>
 
@@ -2353,7 +2731,11 @@
   </section>
 
   <!-- About Us Section -->
+<<<<<<< HEAD
   <section id="about" class="section-clover">
+=======
+  <section id="about" style="background: var(--white);">
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     <div class="about-grid">
       <div class="about-img-box" id="aboutImgBox">
         <i class="fa-solid fa-clover" style="font-size:3.5rem; opacity:0.35;"></i>
@@ -2361,9 +2743,13 @@
       <div>
         <div class="section-eyebrow">About Us</div>
         <h2 class="section-title" id="aboutHeading">Cerita Hangat di Balik The Lucky Pao</h2>
+<<<<<<< HEAD
         <p class="section-sub" id="aboutDesc" style="margin-bottom:20px;">Berawal dari dapur keluarga dengan resep
           turun-temurun, The Lucky Pao menghadirkan bakpao kukus selembut awan, roti panggang artisan, dan donat kentang
           premium tanpa bahan pengawet untuk membawa sedikit keberuntungan di setiap gigitan Anda.</p>
+=======
+        <p class="section-sub" id="aboutDesc" style="margin-bottom:20px;">Berawal dari dapur keluarga dengan resep turun-temurun, The Lucky Pao menghadirkan bakpao kukus selembut awan, roti panggang artisan, dan donat kentang premium tanpa bahan pengawet untuk membawa sedikit keberuntungan di setiap gigitan Anda.</p>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
         <a href="#catalog" class="btn btn-primary btn-sm">Jelajahi Menu Kami</a>
       </div>
     </div>
@@ -2373,7 +2759,11 @@
   <div id="customSectionsContainer"></div>
 
   <!-- Why Choose Us -->
+<<<<<<< HEAD
   <section id="why-us" class="section-clover-cream">
+=======
+  <section id="why-us" style="background: var(--secondary);">
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     <div class="section-inner">
       <div class="section-eyebrow">Why Choose Us</div>
       <h2 class="section-title">Keunggulan The Lucky Pao</h2>
@@ -2397,6 +2787,7 @@
     </div>
   </section>
 
+<<<<<<< HEAD
   <!-- Customer Testimonials -->
   <section id="testimonials" class="section-clover">
     <div class="section-inner">
@@ -2456,6 +2847,8 @@
     </div>
   </section>
 
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
   <!-- Footer -->
   <footer id="contact">
     <div class="footer-grid">
@@ -2475,8 +2868,13 @@
       <div>
         <h3>Kontak</h3>
         <ul id="footerContactList">
+<<<<<<< HEAD
           <li><strong>WhatsApp:</strong> <a href="https://wa.me/6285860002827?text=Halo%20The%20Lucky%20Pao%2C%20saya%20ingin%20bertanya%20tentang%20menu%20dan%20pemesanan." target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">+62 858-6000-2827</a></li>
           <li><strong>Instagram:</strong> <a href="https://instagram.com/theluckypao" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">@theluckypao</a></li>
+=======
+          <li><strong>WhatsApp:</strong> +62 812-3456-7890</li>
+          <li><strong>Instagram:</strong> @theluckypao</li>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
           <li><strong>Alamat:</strong> Jl. Melati Indah No. 28, BSD City, Tangerang</li>
           <li><strong>Jam Operasional:</strong> Senin - Minggu, 08:00 - 20:00 WIB</li>
         </ul>
@@ -2500,6 +2898,7 @@
     <div class="modal-box">
       <button class="modal-close" onclick="closeModal('loginModal')">&times;</button>
       <h2 class="font-serif" style="color:var(--primary); margin-bottom:6px;">Admin Login</h2>
+<<<<<<< HEAD
       <p style="font-size:0.86rem; color:#546058; margin-bottom:14px;">Masuk untuk mengelola katalog dan tampilan
         website.</p>
       <div class="security-warning">
@@ -2507,6 +2906,9 @@
         Autentikasi saat ini masih berjalan di browser (client-side / LocalStorage) dan <strong>belum aman untuk
           produksi publik</strong>. Disarankan bermigrasi ke autentikasi backend (mis. Supabase Auth).
       </div>
+=======
+      <p style="font-size:0.86rem; color:#546058; margin-bottom:18px;">Masuk untuk mengelola katalog dan tampilan website.</p>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       <form id="loginForm">
         <div class="form-group">
           <label>Username</label>
@@ -2521,11 +2923,14 @@
     </div>
   </div>
 
+<<<<<<< HEAD
   <div id="previewBar">
     <span><i class="fa-solid fa-eye"></i> Mode Preview Website</span>
     <button class="btn btn-sage btn-sm" onclick="exitPreviewMode()">Kembali ke Admin</button>
   </div>
 
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
   <!-- Admin Dashboard Full Screen -->
   <div id="adminOverlay">
     <aside class="admin-sidebar">
@@ -2534,6 +2939,7 @@
 
       <div class="admin-group-label">Overview</div>
       <button class="admin-nav-btn active" data-tab="overview"><i class="fa-solid fa-chart-pie"></i> Dashboard</button>
+<<<<<<< HEAD
       <button class="admin-nav-btn" id="toggleLivePreviewBtn" onclick="toggleLivePreview()"><i
           class="fa-solid fa-table-columns"></i> Live Preview (Split)</button>
       <button class="admin-nav-btn" onclick="enterPreviewMode()"><i class="fa-solid fa-eye"></i> Preview
@@ -2544,6 +2950,8 @@
       <button class="admin-nav-btn" data-tab="inventory"><i class="fa-solid fa-warehouse"></i> Inventory & Stok</button>
       <button class="admin-nav-btn" data-tab="discounts"><i class="fa-solid fa-percent"></i> Discount
         Management</button>
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
 
       <div class="admin-group-label">Content Management</div>
       <button class="admin-nav-btn" data-tab="products"><i class="fa-solid fa-box-open"></i> Products</button>
@@ -2554,6 +2962,7 @@
       <div class="admin-group-label">Website Customization</div>
       <button class="admin-nav-btn" data-tab="homeEditor"><i class="fa-solid fa-house"></i> Homepage Editor</button>
       <button class="admin-nav-btn" data-tab="catalogEditor"><i class="fa-solid fa-store"></i> Catalog Editor</button>
+<<<<<<< HEAD
       <button class="admin-nav-btn" data-tab="aboutEditor"><i class="fa-solid fa-book-open"></i> About Us
         Editor</button>
       <button class="admin-nav-btn" data-tab="contactEditor"><i class="fa-solid fa-address-book"></i> Contact
@@ -2568,11 +2977,22 @@
       <div class="admin-group-label">System</div>
       <button class="admin-nav-btn" data-tab="activityLog"><i class="fa-solid fa-clock-rotate-left"></i> Activity
         Log</button>
+=======
+      <button class="admin-nav-btn" data-tab="aboutEditor"><i class="fa-solid fa-book-open"></i> About Us Editor</button>
+      <button class="admin-nav-btn" data-tab="contactEditor"><i class="fa-solid fa-address-book"></i> Contact Editor</button>
+      <button class="admin-nav-btn" data-tab="builder"><i class="fa-solid fa-wand-magic-sparkles"></i> Visual Page Builder</button>
+      <button class="admin-nav-btn" data-tab="background"><i class="fa-solid fa-image"></i> Background Settings</button>
+      <button class="admin-nav-btn" data-tab="branding"><i class="fa-solid fa-palette"></i> Branding & Identity</button>
+      <button class="admin-nav-btn" data-tab="headerFooter"><i class="fa-solid fa-window-maximize"></i> Header & Footer</button>
+
+      <div class="admin-group-label">System</div>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       <button class="admin-nav-btn" data-tab="settings"><i class="fa-solid fa-database"></i> Backup & Database</button>
       <button class="admin-nav-btn" data-tab="account"><i class="fa-solid fa-user-shield"></i> Account Settings</button>
       <button class="admin-nav-btn" id="logoutAdminBtn"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
     </aside>
     <main class="admin-main" id="adminMain"></main>
+<<<<<<< HEAD
     <aside class="admin-preview-pane" id="adminPreviewPane">
       <div class="admin-preview-header">
         <span><i class="fa-solid fa-globe"></i> Live Website Preview</span>
@@ -2620,6 +3040,10 @@
     </div>
   </aside>
 
+=======
+  </div>
+
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
   <div id="toastMsg"></div>
 
   <script>
@@ -2628,6 +3052,7 @@
     const DEFAULT_STATE = {
       branding: {
         storeName: 'The Lucky Pao',
+<<<<<<< HEAD
         storeTagline: 'Artisan Bakery',
         orderBtnText: 'Order Now',
         heroHeadline: 'A Little Happiness<br>in Every <em>Bite.</em>',
@@ -2635,25 +3060,42 @@
         heroImage: '',
         heroImagePos: 'center',
         heroAlign: 'left',
+=======
+        heroHeadline: 'A Little Happiness in Every <em>Bite.</em>',
+        heroSubtitle: 'Kehangatan bakpao kukus selembut awan, roti panggang artisan, dan donat kentang premium dari <strong>The Lucky Pao</strong> — dibuat penuh cinta tanpa pengawet.',
+        heroImage: '',
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
         footerTagline: 'Bakery modern yang menghadirkan kehangatan dan keberuntungan dalam setiap gigitan.',
         copyright: '© 2026 The Lucky Pao. All rights reserved.',
         primaryColor: '#173D32',
         secondaryColor: '#F5F0E6',
         accentColor: '#A7B9A3',
+<<<<<<< HEAD
         bgColor: '#FAFAF7',
         headingFont: "'Playfair Display', serif",
         bodyFont: "'Inter', sans-serif",
         baseFontSize: 16
+=======
+        bgColor: '#FAFAF7'
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       },
       about: {
         heading: 'Cerita Hangat di Balik The Lucky Pao',
         desc: 'Berawal dari dapur keluarga dengan resep turun-temurun, The Lucky Pao menghadirkan bakpao kukus selembut awan, roti panggang artisan, dan donat kentang premium tanpa bahan pengawet untuk membawa sedikit keberuntungan di setiap gigitan Anda.',
+<<<<<<< HEAD
         image: '',
         imagePos: 'center'
       },
       contact: {
         whatsapp: '6285860002827',
         whatsappDisplay: '+62 858-6000-2827',
+=======
+        image: ''
+      },
+      contact: {
+        whatsapp: '6281234567890',
+        whatsappDisplay: '+62 812-3456-7890',
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
         instagram: '@theluckypao',
         address: 'Jl. Melati Indah No. 28, BSD City, Tangerang',
         hours: 'Senin - Minggu, 08:00 - 20:00 WIB'
@@ -2661,11 +3103,15 @@
       heroBg: {
         image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=80',
         position: 'center',
+<<<<<<< HEAD
         overlayOpacity: 0.82,
         useGradient: true,
         gradStart: '#173D32',
         gradEnd: '#173D32',
         gradAngle: 125
+=======
+        overlayOpacity: 0.82
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       },
       catalogSettings: {
         columns: 3,
@@ -2677,6 +3123,7 @@
         home: true,
         catalog: true,
         about: true,
+<<<<<<< HEAD
         whyUs: true,
         testimonials: true,
         gallery: true,
@@ -2704,6 +3151,10 @@
       orders: [],
       discounts: [],
       activityLogs: [],
+=======
+        whyUs: true
+      },
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       customSections: [],
       badges: [
         { name: 'Best Seller', bg: '#173D32', color: '#FFFFFF', icon: 'fa-fire', status: 'Available' },
@@ -2713,7 +3164,14 @@
         { name: 'Limited Stock', bg: '#d97706', color: '#FFFFFF', icon: 'fa-clock', status: 'Available' },
         { name: 'Special Offer', bg: '#7c3aed', color: '#FFFFFF', icon: 'fa-tag', status: 'Available' }
       ],
+<<<<<<< HEAD
       adminAuth: null,
+=======
+      adminAuth: {
+        user: 'admin',
+        pass: 'LuckyPao2026'
+      },
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       categories: [
         { id: 'bakpao', name: 'Bakpao', visible: true },
         { id: 'roti', name: 'Roti', visible: true },
@@ -2721,6 +3179,7 @@
         { id: 'bakpao-karakter', name: 'Bakpao Karakter', visible: true }
       ],
       products: [
+<<<<<<< HEAD
         { id: 1, name: 'Bakpao Ayam Jamur Klasik', cat: 'bakpao', flavor: 'Gurih', price: 14000, stock: 24, status: 'Available', visible: true, badge: 'Best Seller', badgeBg: '#173D32', badgeColor: '#FFFFFF', badgeIcon: 'fa-fire', desc: 'Bakpao kukus lembut dengan isian ayam jamur tumis rempah gurih.', img: '' },
         { id: 2, name: 'Bakpao Cokelat Lumer Belgia', cat: 'bakpao', flavor: 'Manis', price: 15000, stock: 18, status: 'Available', visible: true, badge: 'Best Seller', badgeBg: '#173D32', badgeColor: '#FFFFFF', badgeIcon: 'fa-fire', desc: 'Isian cokelat Belgia lumer yang manis dan tidak eneg.', img: '' },
         { id: 3, name: 'Bakpao Kacang Merah', cat: 'bakpao', flavor: 'Manis', price: 12000, stock: 15, status: 'Available', visible: true, badge: '', badgeBg: '#A7B9A3', badgeColor: '#173D32', badgeIcon: 'fa-star', desc: 'Pasta kacang merah halus klasik dengan aroma harum.', img: '' },
@@ -2728,6 +3187,15 @@
         { id: 5, name: 'Roti Keju Susu Jepang', cat: 'roti', flavor: 'Asin', price: 18000, stock: 4, status: 'Available', visible: true, badge: 'Recommended', badgeBg: '#173D32', badgeColor: '#FFFFFF', badgeIcon: 'fa-star', desc: 'Roti susu empuk berlapis keju cheddar gurih melimpah.', img: '' },
         { id: 6, name: 'Donat Glaze Matcha Uji', cat: 'donat', flavor: 'Manis', price: 16000, stock: 12, status: 'Available', visible: true, badge: 'New Arrival', badgeBg: '#A7B9A3', badgeColor: '#173D32', badgeIcon: 'fa-sparkles', desc: 'Donat kentang empuk dengan glaze matcha premium dari Uji.', img: '' },
         { id: 7, name: 'Bakpao Karakter Panda', cat: 'bakpao-karakter', flavor: 'Manis', price: 18000, stock: 0, status: 'Sold Out', visible: true, badge: 'Sold Out', badgeBg: '#dc2626', badgeColor: '#FFFFFF', badgeIcon: 'fa-circle-xmark', desc: 'Bakpao lucu berbentuk panda dengan isian cokelat susu.', img: '' }
+=======
+        { id: 1, name: 'Bakpao Ayam Jamur Klasik', cat: 'bakpao', flavor: 'Gurih', price: 14000, status: 'Available', visible: true, badge: 'Best Seller', badgeBg: '#173D32', badgeColor: '#FFFFFF', badgeIcon: 'fa-fire', desc: 'Bakpao kukus lembut dengan isian ayam jamur tumis rempah gurih.', img: '' },
+        { id: 2, name: 'Bakpao Cokelat Lumer Belgia', cat: 'bakpao', flavor: 'Manis', price: 15000, status: 'Available', visible: true, badge: 'Best Seller', badgeBg: '#173D32', badgeColor: '#FFFFFF', badgeIcon: 'fa-fire', desc: 'Isian cokelat Belgia lumer yang manis dan tidak eneg.', img: '' },
+        { id: 3, name: 'Bakpao Kacang Merah', cat: 'bakpao', flavor: 'Manis', price: 12000, status: 'Available', visible: true, badge: '', badgeBg: '#A7B9A3', badgeColor: '#173D32', badgeIcon: 'fa-star', desc: 'Pasta kacang merah halus klasik dengan aroma harum.', img: '' },
+        { id: 4, name: 'Roti Sourdough Brioche', cat: 'roti', flavor: 'Original', price: 32000, status: 'Available', visible: true, badge: 'New Arrival', badgeBg: '#A7B9A3', badgeColor: '#173D32', badgeIcon: 'fa-sparkles', desc: 'Roti brioche lembut dengan fermentasi alami yang harum mentega.', img: '' },
+        { id: 5, name: 'Roti Keju Susu Jepang', cat: 'roti', flavor: 'Asin', price: 18000, status: 'Available', visible: true, badge: 'Recommended', badgeBg: '#173D32', badgeColor: '#FFFFFF', badgeIcon: 'fa-star', desc: 'Roti susu empuk berlapis keju cheddar gurih melimpah.', img: '' },
+        { id: 6, name: 'Donat Glaze Matcha Uji', cat: 'donat', flavor: 'Manis', price: 16000, status: 'Available', visible: true, badge: 'New Arrival', badgeBg: '#A7B9A3', badgeColor: '#173D32', badgeIcon: 'fa-sparkles', desc: 'Donat kentang empuk dengan glaze matcha premium dari Uji.', img: '' },
+        { id: 7, name: 'Bakpao Karakter Panda', cat: 'bakpao-karakter', flavor: 'Manis', price: 18000, status: 'Sold Out', visible: true, badge: 'Sold Out', badgeBg: '#dc2626', badgeColor: '#FFFFFF', badgeIcon: 'fa-circle-xmark', desc: 'Bakpao lucu berbentuk panda dengan isian cokelat susu.', img: '' }
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       ]
     };
 
@@ -2743,6 +3211,7 @@
       sectionVisibility: { ...DEFAULT_STATE.sectionVisibility, ...(rawSaved.sectionVisibility || {}) },
       customSections: rawSaved.customSections || [],
       badges: rawSaved.badges || DEFAULT_STATE.badges,
+<<<<<<< HEAD
       adminAuth: rawSaved.adminAuth || null,
       testimonials: rawSaved.testimonials || DEFAULT_STATE.testimonials,
       faqs: rawSaved.faqs || DEFAULT_STATE.faqs,
@@ -2833,12 +3302,18 @@
       document.getElementById('adminOverlay').classList.add('open');
     }
 
+=======
+      adminAuth: rawSaved.adminAuth || DEFAULT_STATE.adminAuth
+    } : DEFAULT_STATE;
+
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     let activeCat = 'all';
     let visibleLimit = 6;
     let editingProductId = null;
     let editingCatId = null;
     let editingSectionId = null;
 
+<<<<<<< HEAD
     function escapeHtml(str) {
       return String(str ?? '')
         .replace(/&/g, '&amp;')
@@ -2939,6 +3414,10 @@
       body.classList.toggle('mobile-view', isMobile);
       if (dBtn) dBtn.classList.toggle('active', !isMobile);
       if (mBtn) mBtn.classList.toggle('active', isMobile);
+=======
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     }
 
     function formatRp(num) {
@@ -2962,6 +3441,7 @@
       if (state.branding.secondaryColor) root.style.setProperty('--secondary', state.branding.secondaryColor);
       if (state.branding.accentColor) root.style.setProperty('--accent', state.branding.accentColor);
       if (state.branding.bgColor) root.style.setProperty('--bg', state.branding.bgColor);
+<<<<<<< HEAD
       if (state.branding.headingFont) root.style.setProperty('--font-heading', state.branding.headingFont);
       if (state.branding.bodyFont) root.style.setProperty('--font-body', state.branding.bodyFont);
       if (state.branding.baseFontSize) root.style.setProperty('--base-font-size', `${Number(state.branding.baseFontSize) || 16}px`);
@@ -2978,10 +3458,16 @@
       if (navTag) navTag.textContent = state.branding.storeTagline || 'Artisan Bakery';
       const navOrder = document.getElementById('navOrderBtn');
       if (navOrder) navOrder.textContent = state.branding.orderBtnText || 'Order Now';
+=======
+
+      const navName = document.getElementById('navStoreName');
+      if (navName) navName.textContent = state.branding.storeName;
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       const heroHeadlineEl = document.getElementById('heroHeadline');
       if (heroHeadlineEl) heroHeadlineEl.innerHTML = state.branding.heroHeadline;
       const heroSubtitleEl = document.getElementById('heroSubtitle');
       if (heroSubtitleEl) heroSubtitleEl.innerHTML = state.branding.heroSubtitle;
+<<<<<<< HEAD
       const heroTextWrap = heroHeadlineEl ? heroHeadlineEl.parentElement : null;
       if (heroTextWrap) {
         const align = state.branding.heroAlign || 'left';
@@ -2991,6 +3477,8 @@
           heroBtns.style.justifyContent = align === 'center' ? 'center' : align === 'right' ? 'flex-end' : 'flex-start';
         }
       }
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       const footerBrandEl = document.getElementById('footerBrand');
       if (footerBrandEl) footerBrandEl.textContent = state.branding.storeName;
       const footerTaglineEl = document.getElementById('footerTagline');
@@ -3001,6 +3489,7 @@
       const heroEl = document.getElementById('home');
       if (heroEl && state.heroBg) {
         const op = Number(state.heroBg.overlayOpacity ?? 0.82);
+<<<<<<< HEAD
         const op2 = Math.max(0.15, Number((op - 0.2).toFixed(2)));
         const angle = Number(state.heroBg.gradAngle ?? 125);
         const c1 = state.heroBg.gradStart || state.branding.primaryColor || '#173D32';
@@ -3008,14 +3497,24 @@
         const pos = state.heroBg.position || 'center';
         const bgUrl = state.heroBg.image ? `, url('${state.heroBg.image.replace(/'/g, "%27")}') ${pos}/cover no-repeat` : '';
         heroEl.style.background = `linear-gradient(${angle}deg, ${hexToRgba(c1, op)}, ${hexToRgba(c2, op2)})${bgUrl}`;
+=======
+        const bgUrl = state.heroBg.image ? `, url('${state.heroBg.image}') ${state.heroBg.position || 'center'}/cover no-repeat` : '';
+        heroEl.style.background = `linear-gradient(125deg, rgba(23,61,50,${op}), rgba(23,61,50,${Math.max(0.2, op - 0.2).toFixed(2)}))${bgUrl}`;
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       }
 
       const heroCard = document.getElementById('heroCard');
       if (heroCard) {
+<<<<<<< HEAD
         const hPos = state.branding.heroImagePos || 'center';
         heroCard.innerHTML = state.branding.heroImage
           ? `<img src="${escapeHtml(state.branding.heroImage)}" alt="${escapeHtml(state.branding.storeName)}" style="object-position:${escapeHtml(hPos)};" />`
           : `<span class="placeholder-text">${escapeHtml(state.branding.storeName)}</span>`;
+=======
+        heroCard.innerHTML = state.branding.heroImage
+          ? `<img src="${state.branding.heroImage}" alt="${state.branding.storeName}" />`
+          : `<span class="placeholder-text">${state.branding.storeName}</span>`;
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       }
 
       const aboutHeadingEl = document.getElementById('aboutHeading');
@@ -3024,6 +3523,7 @@
       if (aboutDescEl) aboutDescEl.textContent = state.about.desc;
       const aboutImgBox = document.getElementById('aboutImgBox');
       if (aboutImgBox) {
+<<<<<<< HEAD
         const aPos = state.about.imagePos || 'center';
         aboutImgBox.innerHTML = state.about.image
           ? `<img src="${escapeHtml(state.about.image)}" alt="${escapeHtml(state.about.heading)}" style="object-position:${escapeHtml(aPos)};" />`
@@ -3049,6 +3549,20 @@
           <li><strong>Instagram:</strong> <a href="${ctaIgHref}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">${escapeHtml(state.contact.instagram)}</a></li>
           <li><strong>Alamat:</strong> ${escapeHtml(state.contact.address)}</li>
           <li><strong>Jam Operasional:</strong> ${escapeHtml(state.contact.hours)}</li>
+=======
+        aboutImgBox.innerHTML = state.about.image
+          ? `<img src="${state.about.image}" alt="${state.about.heading}" />`
+          : `<i class="fa-solid fa-clover" style="font-size:3.5rem; opacity:0.35;"></i>`;
+      }
+
+      const contactList = document.getElementById('footerContactList');
+      if (contactList && state.contact) {
+        contactList.innerHTML = `
+          <li><strong>WhatsApp:</strong> ${state.contact.whatsappDisplay}</li>
+          <li><strong>Instagram:</strong> ${state.contact.instagram}</li>
+          <li><strong>Alamat:</strong> ${state.contact.address}</li>
+          <li><strong>Jam Operasional:</strong> ${state.contact.hours}</li>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
         `;
       }
 
@@ -3057,14 +3571,18 @@
       const catSec = document.getElementById('catalog');
       const aboutSec = document.getElementById('about');
       const whySec = document.getElementById('why-us');
+<<<<<<< HEAD
       const testSec = document.getElementById('testimonials');
       const galSec = document.getElementById('gallery');
       const faqSec = document.getElementById('faq');
       const ctaSec = document.getElementById('cta');
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       if (homeSec) homeSec.classList.toggle('hidden-section', sv.home === false);
       if (catSec) catSec.classList.toggle('hidden-section', sv.catalog === false);
       if (aboutSec) aboutSec.classList.toggle('hidden-section', sv.about === false);
       if (whySec) whySec.classList.toggle('hidden-section', sv.whyUs === false);
+<<<<<<< HEAD
       if (testSec) testSec.classList.toggle('hidden-section', sv.testimonials === false);
       if (galSec) galSec.classList.toggle('hidden-section', sv.gallery === false);
       if (faqSec) faqSec.classList.toggle('hidden-section', sv.faq === false);
@@ -3130,10 +3648,18 @@
       if (state.catalogSettings) {
         const cols = Number(state.catalogSettings.columns || 3);
         root.style.setProperty('--catalog-cols', String(cols));
+=======
+
+      const grid = document.getElementById('productGrid');
+      if (grid && state.catalogSettings) {
+        const cols = Number(state.catalogSettings.columns || 3);
+        grid.style.gridTemplateColumns = `repeat(${cols}, 1fr)`;
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       }
 
       const customWrap = document.getElementById('customSectionsContainer');
       if (customWrap) {
+<<<<<<< HEAD
         customWrap.innerHTML = (state.customSections || []).filter(s => s.visible !== false).map(s => {
           const align = s.align || 'center';
           const margin = align === 'left' ? '0 0 20px' : align === 'right' ? '0 0 20px auto' : '0 auto 20px';
@@ -3165,16 +3691,34 @@
     function renderPublic() {
       applyBrandingAndBg();
       syncRankFilterOptions();
+=======
+        customWrap.innerHTML = (state.customSections || []).filter(s => s.visible !== false).map(s => `
+          <section style="background:${s.bg || '#FAFAF7'}; text-align:${s.align || 'center'};">
+            <h2 class="section-title">${s.title}</h2>
+            <p class="section-sub" style="margin:${s.align === 'left' ? '0 0 20px' : '0 auto 20px'};">${s.desc || ''}</p>
+            ${s.btnText ? `<a href="${s.btnLink || '#catalog'}" class="btn btn-primary btn-sm">${s.btnText}</a>` : ''}
+          </section>
+        `).join('');
+      }
+    }
+
+    function renderPublic() {
+      applyBrandingAndBg();
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       const tabs = document.getElementById('catTabs');
       const visCats = state.categories.filter(c => c.visible !== false);
       tabs.innerHTML = `
         <button class="cat-tab ${activeCat === 'all' ? 'active' : ''}" onclick="selectCat('all')">All Products</button>
+<<<<<<< HEAD
         ${visCats.map(c => `
           <button class="cat-tab ${activeCat === c.id ? 'active' : ''}" onclick="selectCat('${escapeHtml(c.id)}')">
             ${c.img ? `<img src="${escapeHtml(c.img)}" alt="${escapeHtml(c.name)}" />` : ''}
             <span>${escapeHtml(c.name)}</span>
           </button>
         `).join('')}
+=======
+        ${visCats.map(c => `<button class="cat-tab ${activeCat === c.id ? 'active' : ''}" onclick="selectCat('${c.id}')">${c.name}</button>`).join('')}
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       `;
       renderCatalog();
     }
@@ -3191,6 +3735,7 @@
       const flavor = document.getElementById('flavorFilter').value;
       const status = document.getElementById('statusFilter').value;
       const sort = document.getElementById('sortFilter').value;
+<<<<<<< HEAD
       const hiddenCatIds = new Set(state.categories.filter(c => c.visible === false).map(c => c.id));
 
       let list = state.products.filter(p => {
@@ -3203,14 +3748,26 @@
           (p.desc || '').toLowerCase().includes(q) ||
           (Array.isArray(p.variants) && p.variants.join(' ').toLowerCase().includes(q))
         )) return false;
+=======
+
+      let list = state.products.filter(p => {
+        if (p.visible === false) return false;
+        if (activeCat !== 'all' && p.cat !== activeCat) return false;
+        if (q && !(p.name.toLowerCase().includes(q) || p.flavor.toLowerCase().includes(q) || (p.desc || '').toLowerCase().includes(q))) return false;
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
         if (rank && p.badge !== rank) return false;
         if (flavor && p.flavor !== flavor) return false;
         if (status && p.status !== status) return false;
         return true;
       });
 
+<<<<<<< HEAD
       if (sort === 'price-asc') list.sort((a, b) => Number(a.price) - Number(b.price));
       if (sort === 'price-desc') list.sort((a, b) => Number(b.price) - Number(a.price));
+=======
+      if (sort === 'price-asc') list.sort((a, b) => a.price - b.price);
+      if (sort === 'price-desc') list.sort((a, b) => b.price - a.price);
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
 
       document.getElementById('resultCount').textContent = `Menampilkan ${list.length} produk`;
       const shown = list.slice(0, visibleLimit);
@@ -3222,6 +3779,7 @@
       } else {
         grid.innerHTML = shown.map(p => {
           const catObj = state.categories.find(c => c.id === p.cat);
+<<<<<<< HEAD
           const iconClass = normalizeIcon(p.badgeIcon);
           const disc = getProductDiscount(p);
           const badgeHtml = (cs.showBadge !== false && p.badge) ? `<span class="p-badge" style="background:${escapeHtml(p.badgeBg || '#173D32')}; color:${escapeHtml(p.badgeColor || '#fff')};"><i class="fa-solid ${escapeHtml(iconClass)}"></i> ${escapeHtml(p.badge)}</span>` : '';
@@ -3231,10 +3789,15 @@
             : `<span class="product-price">${formatRp(p.price)}</span>`;
           const imgHtml = p.img ? `<img src="${escapeHtml(p.img)}" alt="${escapeHtml(p.name)}" loading="lazy" />` : `<i class="fa-solid fa-clover" style="font-size:2.8rem; opacity:0.35;"></i>`;
           const variantInfo = Array.isArray(p.variants) && p.variants.length ? `<div style="font-size:0.75rem; color:#6B7B70; margin-bottom:10px;"><i class="fa-solid fa-layer-group"></i> ${p.variants.length} varian tersedia</div>` : '';
+=======
+          const badgeHtml = (cs.showBadge !== false && p.badge) ? `<span class="p-badge" style="background:${p.badgeBg || '#173D32'}; color:${p.badgeColor || '#fff'};"><i class="fa-solid ${p.badgeIcon || 'fa-star'}"></i> ${p.badge}</span>` : '';
+          const imgHtml = p.img ? `<img src="${p.img}" alt="${p.name}" loading="lazy" />` : `<i class="fa-solid fa-clover" style="font-size:2.8rem; opacity:0.35;"></i>`;
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
           return `
             <article class="product-card">
               <div class="product-img-wrap" onclick="openDetail(${p.id})">
                 ${badgeHtml}
+<<<<<<< HEAD
                 ${discTagHtml}
                 ${imgHtml}
               </div>
@@ -3249,6 +3812,17 @@
                     ${p.status !== 'Sold Out' ? `<button type="button" class="btn-quick-add" onclick="quickAddToCart(${p.id})" title="Tambah ke Keranjang" aria-label="Tambah ${escapeHtml(p.name)} ke Keranjang"><i class="fa-solid fa-plus"></i></button>` : ''}
                     <button class="btn btn-primary btn-sm" onclick="openDetail(${p.id})">Detail</button>
                   </div>
+=======
+                ${imgHtml}
+              </div>
+              <div class="product-body">
+                <div class="product-cat">${catObj ? catObj.name : p.cat} &bull; ${p.flavor}</div>
+                <h3 class="product-name" onclick="openDetail(${p.id})">${p.name}</h3>
+                ${cs.showDesc !== false ? `<p class="product-desc">${p.desc || ''}</p>` : ''}
+                <div class="product-footer">
+                  ${cs.showPrice !== false ? `<span class="product-price">${formatRp(p.price)}</span>` : '<span></span>'}
+                  <button class="btn btn-primary btn-sm" onclick="openDetail(${p.id})">Detail</button>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
                 </div>
               </div>
             </article>
@@ -3259,6 +3833,7 @@
       document.getElementById('loadMoreBtn').style.display = list.length > visibleLimit ? 'inline-flex' : 'none';
     }
 
+<<<<<<< HEAD
     function toggleFaqItem(btn) {
       const item = btn.closest('.faq-item');
       if (!item) return;
@@ -3352,6 +3927,23 @@
         </div>
       `;
       updateDetailWaAndTotal(p.id);
+=======
+    function openDetail(id) {
+      const p = state.products.find(x => x.id === id);
+      if (!p) return;
+      const waText = encodeURIComponent(`Halo ${state.branding.storeName}, saya ingin memesan ${p.name} (${formatRp(p.price)}).`);
+      const waNum = (state.contact && state.contact.whatsapp) || '6281234567890';
+      document.getElementById('detailContent').innerHTML = `
+        <div style="border-radius:14px; overflow:hidden; aspect-ratio:16/10; background:var(--primary); display:grid; place-items:center; color:#fff; margin-bottom:16px;">
+          ${p.img ? `<img src="${p.img}" style="width:100%;height:100%;object-fit:cover;" />` : `<i class="fa-solid fa-clover" style="font-size:3rem;opacity:0.4;"></i>`}
+        </div>
+        <div style="font-size:0.78rem; text-transform:uppercase; color:#6B7B70; font-weight:600;">${p.flavor} &bull; ${p.status}</div>
+        <h2 class="font-serif" style="color:var(--primary); margin:4px 0 8px;">${p.name}</h2>
+        <p style="font-size:0.92rem; color:#546058; margin-bottom:14px;">${p.desc || ''}</p>
+        <div style="font-size:1.3rem; font-weight:700; color:var(--primary); margin-bottom:18px;">${formatRp(p.price)}</div>
+        <a href="https://wa.me/${waNum}?text=${waText}" target="_blank" class="btn btn-primary" style="width:100%;"><i class="fa-brands fa-whatsapp"></i> Pesan via WhatsApp</a>
+      `;
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       openModal('detailModal');
     }
 
@@ -3361,6 +3953,7 @@
 
       if (tab === 'overview') {
         const avail = state.products.filter(p => p.status === 'Available').length;
+<<<<<<< HEAD
         const hiddenProd = state.products.filter(p => p.visible === false).length;
         const soldOut = state.products.filter(p => p.status === 'Sold Out').length;
         const pendingOrders = (state.orders || []).filter(o => o.status === 'Pending').length;
@@ -3572,10 +4165,41 @@
               <input id="pBadge" placeholder="Kosongkan jika tanpa badge" value="${escapeHtml(ep && ep.badge ? ep.badge : '')}" oninput="updateBadgeLivePreview()" />
               <div class="preset-badges">
                 ${(state.badges || []).map(b => `<button type="button" class="preset-btn" onclick="setBadgePreset('${escapeHtml(b.name).replace(/'/g, "\\'")}','${escapeHtml(b.bg)}','${escapeHtml(b.color)}','${escapeHtml(b.icon)}','${escapeHtml(b.status || 'Available')}')">${escapeHtml(b.name)}</button>`).join('')}
+=======
+        main.innerHTML = `
+          <h1 class="font-serif" style="color:var(--primary);">Dashboard Overview</h1>
+          <div class="stat-grid">
+            <div class="stat-card"><div class="num">${state.products.length}</div><div>Total Produk</div></div>
+            <div class="stat-card"><div class="num">${state.categories.length}</div><div>Total Kategori</div></div>
+            <div class="stat-card"><div class="num">${avail}</div><div>Produk Tersedia</div></div>
+            <div class="stat-card"><div class="num">${(state.customSections || []).length}</div><div>Custom Section</div></div>
+          </div>
+        `;
+      } else if (tab === 'products') {
+        main.innerHTML = `
+          <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">Products & Badges</h1>
+          <div class="admin-card" id="productFormCard">
+            <h3 style="margin-bottom:12px;">${editingProductId ? 'Edit Produk' : 'Tambah Produk Baru'}</h3>
+            <div class="admin-grid-2">
+              <div class="form-group"><label>Nama Produk</label><input id="pName" /></div>
+              <div class="form-group"><label>Kategori</label><select id="pCat">${state.categories.map(c => `<option value="${c.id}">${c.name}</option>`).join('')}</select></div>
+              <div class="form-group"><label>Harga (Rp)</label><input id="pPrice" type="number" /></div>
+              <div class="form-group"><label>Rasa</label><select id="pFlavor"><option>Manis</option><option>Gurih</option><option>Pedas</option><option>Asin</option><option>Original</option></select></div>
+              <div class="form-group"><label>Status</label><select id="pStatus"><option>Available</option><option>Sold Out</option></select></div>
+              <div class="form-group"><label>URL Gambar (Opsional)</label><input id="pImg" placeholder="https://..." /></div>
+            </div>
+            <div class="form-group"><label>Deskripsi Singkat</label><textarea id="pDesc" rows="2"></textarea></div>
+            <div class="form-group">
+              <label>Teks Custom Badge</label>
+              <input id="pBadge" placeholder="Kosongkan jika tanpa badge" />
+              <div class="preset-badges">
+                ${(state.badges || []).map(b => `<button type="button" class="preset-btn" onclick="setBadgePreset('${b.name}','${b.bg}','${b.color}','${b.icon}','${b.status || 'Available'}')">${b.name}</button>`).join('')}
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
                 <button type="button" class="preset-btn" onclick="setBadgePreset('','','','','Available')">Tanpa Badge</button>
               </div>
             </div>
             <div class="admin-grid-3">
+<<<<<<< HEAD
               <div class="form-group"><label>Warna Bg Badge</label><input id="pBadgeBg" type="color" value="${escapeHtml(ep && ep.badgeBg ? ep.badgeBg : '#173D32')}" oninput="updateBadgeLivePreview()" /></div>
               <div class="form-group"><label>Warna Teks Badge</label><input id="pBadgeColor" type="color" value="${escapeHtml(ep && ep.badgeColor ? ep.badgeColor : '#ffffff')}" oninput="updateBadgeLivePreview()" /></div>
               <div class="form-group"><label>Ikon Font Awesome</label><input id="pBadgeIcon" value="${escapeHtml(ep && ep.badgeIcon ? ep.badgeIcon : 'fa-star')}" oninput="updateBadgeLivePreview()" /></div>
@@ -3585,11 +4209,22 @@
             ${ep ? `<button class="btn btn-outline" onclick="editingProductId=null;renderAdminTab('products')">Batal</button>` : ''}
           </div>
           <div class="admin-card table-wrap">
+=======
+              <div class="form-group"><label>Warna Bg Badge</label><input id="pBadgeBg" type="color" value="#173D32" /></div>
+              <div class="form-group"><label>Warna Teks Badge</label><input id="pBadgeColor" type="color" value="#ffffff" /></div>
+              <div class="form-group"><label>Ikon Font Awesome</label><input id="pBadgeIcon" value="fa-star" /></div>
+            </div>
+            <button class="btn btn-primary" onclick="saveProduct()">Simpan Produk</button>
+            ${editingProductId ? `<button class="btn btn-outline" onclick="editingProductId=null;renderAdminTab('products')">Batal</button>` : ''}
+          </div>
+          <div class="admin-card" style="overflow-x:auto;">
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
             <table>
               <thead><tr><th>Produk</th><th>Harga</th><th>Badge</th><th>Status</th><th>Aksi</th></tr></thead>
               <tbody>
                 ${state.products.map((p, idx) => `
                   <tr>
+<<<<<<< HEAD
                     <td>
                       <div style="display:flex; align-items:center; gap:10px;">
                         ${p.img ? `<img class="admin-thumb" src="${escapeHtml(p.img)}" alt="${escapeHtml(p.name)}" />` : `<div class="admin-thumb" style="display:grid;place-items:center;color:var(--primary);opacity:0.45;"><i class="fa-solid fa-clover"></i></div>`}
@@ -3602,6 +4237,12 @@
                     <td>${formatRp(p.price)}</td>
                     <td>${p.badge ? `<span class="badge-preview-box" style="background:${escapeHtml(p.badgeBg)};color:${escapeHtml(p.badgeColor)};"><i class="fa-solid ${escapeHtml(normalizeIcon(p.badgeIcon))}"></i>${escapeHtml(p.badge)}</span>` : '-'}</td>
                     <td>${escapeHtml(p.status)}</td>
+=======
+                    <td><strong>${p.name}</strong><br><small>${p.flavor} ${p.visible === false ? '(Hidden)' : ''}</small></td>
+                    <td>${formatRp(p.price)}</td>
+                    <td>${p.badge ? `<span class="badge-preview-box" style="background:${p.badgeBg};color:${p.badgeColor};"><i class="fa-solid ${p.badgeIcon}"></i>${p.badge}</span>` : '-'}</td>
+                    <td>${p.status}</td>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
                     <td style="white-space:nowrap;">
                       <button class="btn btn-outline btn-sm" onclick="moveProduct(${idx}, -1)" title="Naik">↑</button>
                       <button class="btn btn-outline btn-sm" onclick="moveProduct(${idx}, 1)" title="Turun">↓</button>
@@ -3616,6 +4257,7 @@
             </table>
           </div>
         `;
+<<<<<<< HEAD
         updateBadgeLivePreview();
       } else if (tab === 'categories') {
         const ec = editingCatId ? state.categories.find(x => x.id === editingCatId) : null;
@@ -3659,6 +4301,33 @@
                       <button class="btn btn-outline btn-sm" onclick="editCategory('${escapeHtml(c.id)}')">Edit</button>
                       <button class="btn btn-outline btn-sm" onclick="toggleCategory('${escapeHtml(c.id)}')">${c.visible !== false ? 'Hide' : 'Show'}</button>
                       <button class="btn btn-sm" style="background:#fee2e2;color:#b91c1c;" onclick="deleteCategory('${escapeHtml(c.id)}')">Hapus</button>
+=======
+      } else if (tab === 'categories') {
+        main.innerHTML = `
+          <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">Category Management</h1>
+          <div class="admin-card">
+            <h3 style="margin-bottom:12px;">${editingCatId ? 'Edit Kategori' : 'Tambah Kategori Baru'}</h3>
+            <div class="admin-grid-2">
+              <div class="form-group"><label>Nama Kategori</label><input id="catNameInput" placeholder="Misal: Hampers" /></div>
+              <div class="form-group"><label>Status Tampil</label><select id="catVisInput"><option value="true">Visible</option><option value="false">Hidden</option></select></div>
+            </div>
+            <button class="btn btn-primary" onclick="saveCategory()">Simpan Kategori</button>
+            ${editingCatId ? `<button class="btn btn-outline" onclick="editingCatId=null;renderAdminTab('categories')">Batal</button>` : ''}
+          </div>
+          <div class="admin-card">
+            <table>
+              <thead><tr><th>Nama</th><th>ID</th><th>Status</th><th>Aksi</th></tr></thead>
+              <tbody>
+                ${state.categories.map(c => `
+                  <tr>
+                    <td><strong>${c.name}</strong></td>
+                    <td>${c.id}</td>
+                    <td>${c.visible !== false ? 'Visible' : 'Hidden'}</td>
+                    <td>
+                      <button class="btn btn-outline btn-sm" onclick="editCategory('${c.id}')">Edit</button>
+                      <button class="btn btn-outline btn-sm" onclick="toggleCategory('${c.id}')">${c.visible !== false ? 'Hide' : 'Show'}</button>
+                      <button class="btn btn-sm" style="background:#fee2e2;color:#b91c1c;" onclick="deleteCategory('${c.id}')">Hapus</button>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
                     </td>
                   </tr>
                 `).join('')}
@@ -3680,15 +4349,25 @@
             </div>
             <button class="btn btn-primary" onclick="addBadgePreset()">Tambah Badge</button>
           </div>
+<<<<<<< HEAD
           <div class="admin-card table-wrap">
+=======
+          <div class="admin-card">
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
             <table>
               <thead><tr><th>Preview</th><th>Ikon</th><th>Status</th><th>Aksi</th></tr></thead>
               <tbody>
                 ${(state.badges || []).map((b, i) => `
                   <tr>
+<<<<<<< HEAD
                     <td><span class="badge-preview-box" style="background:${escapeHtml(b.bg)};color:${escapeHtml(b.color)};"><i class="fa-solid ${escapeHtml(normalizeIcon(b.icon))}"></i>${escapeHtml(b.name)}</span></td>
                     <td>${escapeHtml(b.icon)}</td>
                     <td>${escapeHtml(b.status)}</td>
+=======
+                    <td><span class="badge-preview-box" style="background:${b.bg};color:${b.color};"><i class="fa-solid ${b.icon}"></i>${b.name}</span></td>
+                    <td>${b.icon}</td>
+                    <td>${b.status}</td>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
                     <td><button class="btn btn-sm" style="background:#fee2e2;color:#b91c1c;" onclick="deleteBadgePreset(${i})">Hapus</button></td>
                   </tr>
                 `).join('')}
@@ -3698,7 +4377,10 @@
         `;
       } else if (tab === 'sections') {
         const sv = state.sectionVisibility || {};
+<<<<<<< HEAD
         const es = editingSectionId !== null ? state.customSections[editingSectionId] : null;
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
         main.innerHTML = `
           <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">Section Management</h1>
           <div class="admin-card">
@@ -3707,6 +4389,7 @@
             <div class="switch-row"><span>Catalog Section</span><button class="btn btn-outline btn-sm" onclick="toggleBuiltInSection('catalog')">${sv.catalog === false ? 'Show' : 'Hide'}</button></div>
             <div class="switch-row"><span>About Us Section</span><button class="btn btn-outline btn-sm" onclick="toggleBuiltInSection('about')">${sv.about === false ? 'Show' : 'Hide'}</button></div>
             <div class="switch-row"><span>Why Choose Us Section</span><button class="btn btn-outline btn-sm" onclick="toggleBuiltInSection('whyUs')">${sv.whyUs === false ? 'Show' : 'Hide'}</button></div>
+<<<<<<< HEAD
             <div class="switch-row"><span>Customer Testimonials</span><button class="btn btn-outline btn-sm" onclick="toggleBuiltInSection('testimonials')">${sv.testimonials === false ? 'Show' : 'Hide'}</button></div>
             <div class="switch-row"><span>Instagram Gallery</span><button class="btn btn-outline btn-sm" onclick="toggleBuiltInSection('gallery')">${sv.gallery === false ? 'Show' : 'Hide'}</button></div>
             <div class="switch-row"><span>FAQ Accordion</span><button class="btn btn-outline btn-sm" onclick="toggleBuiltInSection('faq')">${sv.faq === false ? 'Show' : 'Hide'}</button></div>
@@ -3738,12 +4421,39 @@
                       <button class="btn btn-outline btn-sm" onclick="moveCustomSection(${i}, -1)" title="Naik">↑</button>
                       <button class="btn btn-outline btn-sm" onclick="moveCustomSection(${i}, 1)" title="Turun">↓</button>
                       <button class="btn btn-outline btn-sm" onclick="editCustomSection(${i})">Edit</button>
+=======
+          </div>
+          <div class="admin-card">
+            <h3 style="margin-bottom:12px;">${editingSectionId ? 'Edit Custom Section' : 'Tambah Custom Section'}</h3>
+            <div class="admin-grid-2">
+              <div class="form-group"><label>Judul Section</label><input id="csTitle" placeholder="Misal: Promo Akhir Pekan" /></div>
+              <div class="form-group"><label>Warna Background</label><input id="csBg" type="color" value="#F5F0E6" /></div>
+              <div class="form-group"><label>Alignment</label><select id="csAlign"><option value="center">Center</option><option value="left">Left</option></select></div>
+              <div class="form-group"><label>Teks Tombol (Opsional)</label><input id="csBtn" placeholder="Misal: Pesan Sekarang" /></div>
+            </div>
+            <div class="form-group"><label>Deskripsi</label><textarea id="csDesc" rows="2"></textarea></div>
+            <button class="btn btn-primary" onclick="saveCustomSection()">Simpan Section</button>
+          </div>
+          <div class="admin-card">
+            <table>
+              <thead><tr><th>Judul</th><th>Status</th><th>Aksi</th></tr></thead>
+              <tbody>
+                ${(state.customSections || []).map((s, i) => `
+                  <tr>
+                    <td><strong>${s.title}</strong></td>
+                    <td>${s.visible !== false ? 'Visible' : 'Hidden'}</td>
+                    <td>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
                       <button class="btn btn-outline btn-sm" onclick="duplicateCustomSection(${i})">Duplicate</button>
                       <button class="btn btn-outline btn-sm" onclick="toggleCustomSection(${i})">${s.visible !== false ? 'Hide' : 'Show'}</button>
                       <button class="btn btn-sm" style="background:#fee2e2;color:#b91c1c;" onclick="deleteCustomSection(${i})">Hapus</button>
                     </td>
                   </tr>
+<<<<<<< HEAD
                 `).join('') || '<tr><td colspan="4">Belum ada custom section.</td></tr>'}
+=======
+                `).join('') || '<tr><td colspan="3">Belum ada custom section.</td></tr>'}
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
               </tbody>
             </table>
           </div>
@@ -3752,6 +4462,7 @@
         main.innerHTML = `
           <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">Homepage Editor</h1>
           <div class="admin-card">
+<<<<<<< HEAD
             <div class="form-group"><label>Hero Headline (HTML diperbolehkan)</label><input id="bHeroHeadline" value="${escapeHtml(state.branding.heroHeadline)}" /></div>
             <div class="form-group"><label>Hero Subtitle</label><textarea id="bHeroSub" rows="3">${escapeHtml(state.branding.heroSubtitle)}</textarea></div>
             <div class="admin-grid-2">
@@ -3767,6 +4478,11 @@
                 <button type="button" class="btn btn-outline btn-sm" onclick="clearImageField('bHeroImg', 'bHeroImgPreview', 'bHeroImgFile')">Hapus Gambar</button>
               </div>
             </div>
+=======
+            <div class="form-group"><label>Hero Headline (HTML diperbolehkan)</label><input id="bHeroHeadline" value="${state.branding.heroHeadline.replace(/"/g, '&quot;')}" /></div>
+            <div class="form-group"><label>Hero Subtitle</label><textarea id="bHeroSub" rows="3">${state.branding.heroSubtitle}</textarea></div>
+            <div class="form-group"><label>URL Gambar Kotak Hero (Opsional)</label><input id="bHeroImg" value="${state.branding.heroImage || ''}" placeholder="https://..." /></div>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
             <button class="btn btn-primary" onclick="saveHomeEditor()">Simpan Homepage</button>
           </div>
         `;
@@ -3775,10 +4491,17 @@
         main.innerHTML = `
           <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">Catalog Editor</h1>
           <div class="admin-card">
+<<<<<<< HEAD
             <div class="form-group"><label>Jumlah Kolom Grid (Desktop)</label><select id="csCols"><option value="2" ${cs.columns == 2 ? 'selected' : ''}>2 Kolom</option><option value="3" ${cs.columns == 3 ? 'selected' : ''}>3 Kolom</option><option value="4" ${cs.columns == 4 ? 'selected' : ''}>4 Kolom</option></select></div>
             <div class="switch-row"><span>Tampilkan Deskripsi Singkat</span><input type="checkbox" id="csShowDesc" ${cs.showDesc !== false ? 'checked' : ''} /></div>
             <div class="switch-row"><span>Tampilkan Harga</span><input type="checkbox" id="csShowPrice" ${cs.showPrice !== false ? 'checked' : ''} /></div>
             <div class="switch-row"><span>Tampilkan Badge</span><input type="checkbox" id="csShowBadge" ${cs.showBadge !== false ? 'checked' : ''} /></div>
+=======
+            <div class="form-group"><label>Jumlah Kolom Grid</label><select id="csCols"><option value="2" ${cs.columns==2?'selected':''}>2 Kolom</option><option value="3" ${cs.columns==3?'selected':''}>3 Kolom</option><option value="4" ${cs.columns==4?'selected':''}>4 Kolom</option></select></div>
+            <div class="switch-row"><span>Tampilkan Deskripsi Singkat</span><input type="checkbox" id="csShowDesc" ${cs.showDesc!==false?'checked':''} /></div>
+            <div class="switch-row"><span>Tampilkan Harga</span><input type="checkbox" id="csShowPrice" ${cs.showPrice!==false?'checked':''} /></div>
+            <div class="switch-row"><span>Tampilkan Badge</span><input type="checkbox" id="csShowBadge" ${cs.showBadge!==false?'checked':''} /></div>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
             <button class="btn btn-primary" onclick="saveCatalogSettings()">Simpan Pengaturan Katalog</button>
           </div>
         `;
@@ -3786,6 +4509,7 @@
         main.innerHTML = `
           <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">About Us Editor</h1>
           <div class="admin-card">
+<<<<<<< HEAD
             <div class="form-group"><label>Judul About Us</label><input id="abHeading" value="${escapeHtml(state.about.heading)}" /></div>
             <div class="form-group"><label>Deskripsi Cerita Toko</label><textarea id="abDesc" rows="4">${escapeHtml(state.about.desc)}</textarea></div>
             <div class="form-group"><label>Posisi Gambar About Us</label><select id="abImgPos"><option value="center" ${(state.about.imagePos || 'center') === 'center' ? 'selected' : ''}>Center</option><option value="top" ${state.about.imagePos === 'top' ? 'selected' : ''}>Top</option><option value="bottom" ${state.about.imagePos === 'bottom' ? 'selected' : ''}>Bottom</option><option value="left" ${state.about.imagePos === 'left' ? 'selected' : ''}>Left</option><option value="right" ${state.about.imagePos === 'right' ? 'selected' : ''}>Right</option></select></div>
@@ -3798,6 +4522,11 @@
                 <button type="button" class="btn btn-outline btn-sm" onclick="clearImageField('abImg', 'abImgPreview', 'abImgFile')">Hapus Gambar</button>
               </div>
             </div>
+=======
+            <div class="form-group"><label>Judul About Us</label><input id="abHeading" value="${state.about.heading}" /></div>
+            <div class="form-group"><label>Deskripsi Cerita Toko</label><textarea id="abDesc" rows="4">${state.about.desc}</textarea></div>
+            <div class="form-group"><label>URL Gambar About Us (Opsional)</label><input id="abImg" value="${state.about.image || ''}" placeholder="https://..." /></div>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
             <button class="btn btn-primary" onclick="saveAboutEditor()">Simpan About Us</button>
           </div>
         `;
@@ -3806,16 +4535,26 @@
           <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">Contact Editor</h1>
           <div class="admin-card">
             <div class="admin-grid-2">
+<<<<<<< HEAD
               <div class="form-group"><label>Nomor WA (tanpa +)</label><input id="ctWa" value="${escapeHtml(state.contact.whatsapp)}" /></div>
               <div class="form-group"><label>Tampilan WA</label><input id="ctWaDisp" value="${escapeHtml(state.contact.whatsappDisplay)}" /></div>
               <div class="form-group"><label>Instagram</label><input id="ctIg" value="${escapeHtml(state.contact.instagram)}" /></div>
               <div class="form-group"><label>Jam Operasional</label><input id="ctHours" value="${escapeHtml(state.contact.hours)}" /></div>
             </div>
             <div class="form-group"><label>Alamat Toko</label><textarea id="ctAddr" rows="2">${escapeHtml(state.contact.address)}</textarea></div>
+=======
+              <div class="form-group"><label>Nomor WA (tanpa +)</label><input id="ctWa" value="${state.contact.whatsapp}" /></div>
+              <div class="form-group"><label>Tampilan WA</label><input id="ctWaDisp" value="${state.contact.whatsappDisplay}" /></div>
+              <div class="form-group"><label>Instagram</label><input id="ctIg" value="${state.contact.instagram}" /></div>
+              <div class="form-group"><label>Jam Operasional</label><input id="ctHours" value="${state.contact.hours}" /></div>
+            </div>
+            <div class="form-group"><label>Alamat Toko</label><textarea id="ctAddr" rows="2">${state.contact.address}</textarea></div>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
             <button class="btn btn-primary" onclick="saveContactEditor()">Simpan Kontak</button>
           </div>
         `;
       } else if (tab === 'builder') {
+<<<<<<< HEAD
         const hf = state.branding.headingFont || "'Playfair Display', serif";
         const bf = state.branding.bodyFont || "'Inter', sans-serif";
         main.innerHTML = `
@@ -3881,6 +4620,29 @@
               <div class="form-group"><label>Gradient Start</label><input id="bgGradStart" type="color" value="${escapeHtml(hb.gradStart || state.branding.primaryColor || '#173D32')}" /></div>
               <div class="form-group"><label>Gradient End</label><input id="bgGradEnd" type="color" value="${escapeHtml(hb.gradEnd || state.branding.primaryColor || '#173D32')}" /></div>
               <div class="form-group"><label>Sudut Gradient (deg)</label><input id="bgGradAngle" type="number" min="0" max="360" value="${Number(hb.gradAngle ?? 125)}" /></div>
+=======
+        main.innerHTML = `
+          <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">Visual Page Builder</h1>
+          <div class="admin-card">
+            <p style="margin-bottom:14px; font-size:0.9rem;">Atur warna global website secara langsung.</p>
+            <div class="admin-grid-2">
+              <div class="form-group"><label>Primary Color</label><input id="vpPrimary" type="color" value="${state.branding.primaryColor}" /></div>
+              <div class="form-group"><label>Secondary Color</label><input id="vpSecondary" type="color" value="${state.branding.secondaryColor}" /></div>
+              <div class="form-group"><label>Accent Color</label><input id="vpAccent" type="color" value="${state.branding.accentColor}" /></div>
+              <div class="form-group"><label>Background Color</label><input id="vpBg" type="color" value="${state.branding.bgColor}" /></div>
+            </div>
+            <button class="btn btn-primary" onclick="saveBuilderTheme()">Publish Theme</button>
+          </div>
+        `;
+      } else if (tab === 'background') {
+        main.innerHTML = `
+          <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">Background Settings</h1>
+          <div class="admin-card">
+            <div class="form-group"><label>URL Gambar Background Hero</label><input id="bgImg" value="${state.heroBg.image || ''}" /></div>
+            <div class="admin-grid-2">
+              <div class="form-group"><label>Posisi Gambar</label><select id="bgPos"><option value="center" ${state.heroBg.position==='center'?'selected':''}>Center</option><option value="top" ${state.heroBg.position==='top'?'selected':''}>Top</option><option value="bottom" ${state.heroBg.position==='bottom'?'selected':''}>Bottom</option></select></div>
+              <div class="form-group"><label>Overlay Darkness (${state.heroBg.overlayOpacity})</label><input id="bgOp" type="range" min="0.2" max="0.95" step="0.05" value="${state.heroBg.overlayOpacity}" /></div>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
             </div>
             <button class="btn btn-primary" onclick="saveBgSettings()">Simpan Background</button>
             <button class="btn btn-outline" onclick="resetBgSettings()">Reset Default</button>
@@ -3890,6 +4652,7 @@
         main.innerHTML = `
           <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">Branding & Identity</h1>
           <div class="admin-card">
+<<<<<<< HEAD
             <div class="form-group"><label>Nama Toko</label><input id="bStoreName" value="${escapeHtml(state.branding.storeName)}" /></div>
             <div class="form-group"><label>Tagline Header</label><input id="bStoreTag" value="${escapeHtml(state.branding.storeTagline || 'Artisan Bakery')}" /></div>
             <div class="form-group">
@@ -3902,6 +4665,10 @@
               </div>
             </div>
             <div class="form-group"><label>Tagline Footer</label><textarea id="bFooterTag" rows="2">${escapeHtml(state.branding.footerTagline)}</textarea></div>
+=======
+            <div class="form-group"><label>Nama Toko</label><input id="bStoreName" value="${state.branding.storeName}" /></div>
+            <div class="form-group"><label>Tagline Footer</label><textarea id="bFooterTag" rows="2">${state.branding.footerTagline}</textarea></div>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
             <button class="btn btn-primary" onclick="saveBranding()">Simpan Branding</button>
           </div>
         `;
@@ -3909,12 +4676,17 @@
         main.innerHTML = `
           <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">Header & Footer</h1>
           <div class="admin-card">
+<<<<<<< HEAD
             <div class="admin-grid-2">
               <div class="form-group"><label>Nama Brand Header</label><input id="hfName" value="${escapeHtml(state.branding.storeName)}" /></div>
               <div class="form-group"><label>Subtitle Header</label><input id="hfSub" value="${escapeHtml(state.branding.storeTagline || 'Artisan Bakery')}" /></div>
             </div>
             <div class="form-group"><label>Teks Tombol Order Header</label><input id="hfOrderBtn" value="${escapeHtml(state.branding.orderBtnText || 'Order Now')}" /></div>
             <div class="form-group"><label>Teks Copyright Footer</label><input id="hfCopy" value="${escapeHtml(state.branding.copyright)}" /></div>
+=======
+            <div class="form-group"><label>Nama Brand Header</label><input id="hfName" value="${state.branding.storeName}" /></div>
+            <div class="form-group"><label>Teks Copyright Footer</label><input id="hfCopy" value="${state.branding.copyright}" /></div>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
             <button class="btn btn-primary" onclick="saveHeaderFooter()">Simpan Header & Footer</button>
           </div>
         `;
@@ -3922,6 +4694,7 @@
         main.innerHTML = `
           <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">Backup & Database</h1>
           <div class="admin-card">
+<<<<<<< HEAD
             <h3 style="margin-bottom:8px;">Download Backup JSON</h3>
             <p style="margin-bottom:14px; font-size:0.9rem;">Unduh cadangan data katalog dalam format JSON untuk disimpan atau migrasi ke backend seperti Supabase.</p>
             <button class="btn btn-primary" onclick="exportJson()"><i class="fa-solid fa-download"></i> Download Backup JSON</button>
@@ -3930,11 +4703,16 @@
             <h3 style="margin-bottom:8px;">Import / Restore Backup JSON</h3>
             <p style="margin-bottom:14px; font-size:0.9rem;">Pulihkan data produk, kategori, section, dan pengaturan dari file backup JSON sebelumnya.</p>
             <input type="file" id="importJsonFile" accept="application/json,.json" onchange="importJson(this)" />
+=======
+            <p style="margin-bottom:14px;">Unduh cadangan data katalog dalam format JSON untuk migrasi ke backend seperti Supabase.</p>
+            <button class="btn btn-primary" onclick="exportJson()">Download Backup JSON</button>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
           </div>
         `;
       } else if (tab === 'account') {
         main.innerHTML = `
           <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">Account Settings</h1>
+<<<<<<< HEAD
           <div class="security-warning">
             <strong><i class="fa-solid fa-triangle-exclamation"></i> Catatan Keamanan Penting</strong>
             Tidak ada username/password yang ditanam di kode sumber. Kredensial disimpan dalam bentuk hash (SHA-256) di browser (<code>localStorage</code>). Meskipun lebih baik dari teks biasa, autentikasi frontend tetap <strong>tidak seaman server/backend</strong> (mis. Supabase Auth, Firebase Auth, atau backend API) untuk website publik.
@@ -3942,12 +4720,18 @@
           <div class="admin-card">
             <div class="form-group"><label>Username Admin Baru</label><input id="accUser" placeholder="Kosongkan jika tidak ingin mengganti" autocomplete="off" /></div>
             <div class="form-group"><label>Password Admin Baru</label><input id="accPass" type="password" placeholder="Minimal 6 karakter" autocomplete="new-password" /></div>
+=======
+          <div class="admin-card">
+            <div class="form-group"><label>Username Admin Baru</label><input id="accUser" value="${state.adminAuth.user}" /></div>
+            <div class="form-group"><label>Password Admin Baru</label><input id="accPass" type="password" placeholder="Kosongkan jika tidak ingin mengganti" /></div>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
             <button class="btn btn-primary" onclick="saveAccount()">Update Akun</button>
           </div>
         `;
       }
     }
 
+<<<<<<< HEAD
     function handleImageUpload(fileInput, urlInputId, previewId) {
       const file = fileInput.files && fileInput.files[0];
       if (!file) return;
@@ -3981,12 +4765,15 @@
         : `<span style="color:#6B7B70;">Tanpa badge</span>`;
     }
 
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     function setBadgePreset(text, bg, color, icon, status) {
       document.getElementById('pBadge').value = text;
       if (bg) document.getElementById('pBadgeBg').value = bg;
       if (color) document.getElementById('pBadgeColor').value = color;
       if (icon) document.getElementById('pBadgeIcon').value = icon;
       if (status) document.getElementById('pStatus').value = status;
+<<<<<<< HEAD
       updateBadgeLivePreview();
     }
 
@@ -4123,11 +4910,14 @@
       saveState();
       renderAdminTab('activityLog');
       showToast('Activity log dibersihkan.');
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     }
 
     function saveProduct() {
       const name = document.getElementById('pName').value.trim();
       if (!name) return showToast('Nama produk wajib diisi.');
+<<<<<<< HEAD
       const price = Number(document.getElementById('pPrice').value || 0);
       if (price < 0) return showToast('Harga tidak boleh negatif.');
       const stock = Math.max(0, Number(document.getElementById('pStock').value || 0));
@@ -4140,11 +4930,20 @@
         stock,
         flavor: document.getElementById('pFlavor').value,
         status: stock === 0 ? 'Sold Out' : document.getElementById('pStatus').value,
+=======
+      const data = {
+        name,
+        cat: document.getElementById('pCat').value,
+        price: Number(document.getElementById('pPrice').value || 0),
+        flavor: document.getElementById('pFlavor').value,
+        status: document.getElementById('pStatus').value,
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
         img: document.getElementById('pImg').value.trim(),
         desc: document.getElementById('pDesc').value.trim(),
         badge: document.getElementById('pBadge').value.trim(),
         badgeBg: document.getElementById('pBadgeBg').value,
         badgeColor: document.getElementById('pBadgeColor').value,
+<<<<<<< HEAD
         badgeIcon: normalizeIcon(document.getElementById('pBadgeIcon').value.trim() || 'fa-star'),
         variants
       };
@@ -4160,6 +4959,18 @@
       } else {
         state.products.unshift({ id: Date.now(), visible: true, ...data });
         logActivity('Tambah Produk', `${name} (${formatRp(price)}, stok ${stock})`);
+=======
+        badgeIcon: document.getElementById('pBadgeIcon').value.trim() || 'fa-star',
+        visible: true
+      };
+      if (editingProductId) {
+        const idx = state.products.findIndex(x => x.id === editingProductId);
+        if (idx !== -1) state.products[idx] = { ...state.products[idx], ...data };
+        editingProductId = null;
+        showToast('Produk diperbarui.');
+      } else {
+        state.products.unshift({ id: Date.now(), ...data });
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
         showToast('Produk ditambahkan.');
       }
       saveState();
@@ -4168,6 +4979,7 @@
     }
 
     function editProduct(id) {
+<<<<<<< HEAD
       editingProductId = id;
       renderAdminTab('products');
       document.getElementById('adminMain').scrollTo({ top: 0, behavior: 'smooth' });
@@ -4181,6 +4993,31 @@
       state.products = state.products.filter(x => x.id !== id);
       if (editingProductId === id) editingProductId = null;
       logActivity('Hapus Produk', p ? p.name : String(id));
+=======
+      const p = state.products.find(x => x.id === id);
+      if (!p) return;
+      editingProductId = id;
+      renderAdminTab('products');
+      setTimeout(() => {
+        document.getElementById('pName').value = p.name;
+        document.getElementById('pCat').value = p.cat;
+        document.getElementById('pPrice').value = p.price;
+        document.getElementById('pFlavor').value = p.flavor;
+        document.getElementById('pStatus').value = p.status;
+        document.getElementById('pImg').value = p.img || '';
+        document.getElementById('pDesc').value = p.desc || '';
+        document.getElementById('pBadge').value = p.badge || '';
+        document.getElementById('pBadgeBg').value = p.badgeBg || '#173D32';
+        document.getElementById('pBadgeColor').value = p.badgeColor || '#ffffff';
+        document.getElementById('pBadgeIcon').value = p.badgeIcon || 'fa-star';
+        document.getElementById('adminMain').scrollTo({ top: 0, behavior: 'smooth' });
+        document.getElementById('pName').focus();
+      }, 20);
+    }
+
+    function deleteProduct(id) {
+      state.products = state.products.filter(x => x.id !== id);
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       saveState();
       renderPublic();
       renderAdminTab('products');
@@ -4201,30 +5038,46 @@
 
     function duplicateProduct(id) {
       const p = state.products.find(x => x.id === id);
+<<<<<<< HEAD
       if (p) {
         const clone = { ...p, id: Date.now(), name: p.name + ' (Copy)', variants: Array.isArray(p.variants) ? [...p.variants] : [] };
         state.products.unshift(clone);
         saveState(); renderPublic(); renderAdminTab('products'); showToast('Produk diduplikasi.');
       }
+=======
+      if (p) { state.products.unshift({ ...p, id: Date.now(), name: p.name + ' (Copy)' }); saveState(); renderPublic(); renderAdminTab('products'); showToast('Produk diduplikasi.'); }
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     }
 
     function saveCategory() {
       const name = document.getElementById('catNameInput').value.trim();
       const vis = document.getElementById('catVisInput').value === 'true';
+<<<<<<< HEAD
       const img = document.getElementById('catImgInput').value.trim();
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       if (!name) return showToast('Nama kategori wajib diisi.');
       const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
       if (editingCatId) {
         const c = state.categories.find(x => x.id === editingCatId);
+<<<<<<< HEAD
         if (c) { c.name = name; c.visible = vis; c.img = img; }
         editingCatId = null;
       } else {
         if (state.categories.some(c => c.id === slug)) return showToast('Kategori sudah ada.');
         state.categories.push({ id: slug, name, visible: vis, img });
+=======
+        if (c) { c.name = name; c.visible = vis; }
+        editingCatId = null;
+      } else {
+        if (state.categories.some(c => c.id === slug)) return showToast('Kategori sudah ada.');
+        state.categories.push({ id: slug, name, visible: vis });
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       }
       saveState(); renderPublic(); renderAdminTab('categories'); showToast('Kategori disimpan.');
     }
     function editCategory(id) {
+<<<<<<< HEAD
       editingCatId = id;
       renderAdminTab('categories');
       document.getElementById('adminMain').scrollTo({ top: 0, behavior: 'smooth' });
@@ -4236,17 +5089,30 @@
       if (target < 0 || target >= state.categories.length) return;
       [state.categories[idx], state.categories[target]] = [state.categories[target], state.categories[idx]];
       saveState(); renderPublic(); renderAdminTab('categories');
+=======
+      const c = state.categories.find(x => x.id === id);
+      if (!c) return;
+      editingCatId = id; renderAdminTab('categories');
+      setTimeout(() => {
+        document.getElementById('catNameInput').value = c.name;
+        document.getElementById('catVisInput').value = String(c.visible !== false);
+      }, 20);
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     }
     function toggleCategory(id) {
       const c = state.categories.find(x => x.id === id);
       if (c) { c.visible = c.visible === false ? true : false; saveState(); renderPublic(); renderAdminTab('categories'); }
     }
     function deleteCategory(id) {
+<<<<<<< HEAD
       const c = state.categories.find(x => x.id === id);
       if (!confirm(`Hapus kategori "${c ? c.name : id}"? Produk dalam kategori ini tetap aman.`)) return;
       state.categories = state.categories.filter(x => x.id !== id);
       if (activeCat === id) activeCat = 'all';
       if (editingCatId === id) editingCatId = null;
+=======
+      state.categories = state.categories.filter(x => x.id !== id);
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       saveState(); renderPublic(); renderAdminTab('categories'); showToast('Kategori dihapus (produk tetap aman).');
     }
 
@@ -4255,6 +5121,7 @@
       if (!name) return showToast('Nama badge wajib diisi.');
       state.badges.push({
         name, bg: document.getElementById('nbBg').value, color: document.getElementById('nbColor').value,
+<<<<<<< HEAD
         icon: normalizeIcon(document.getElementById('nbIcon').value.trim() || 'fa-tag'), status: document.getElementById('nbStatus').value
       });
       saveState(); renderPublic(); renderAdminTab('badges'); showToast('Badge ditambahkan.');
@@ -4263,6 +5130,13 @@
       if (!confirm(`Hapus preset badge "${state.badges[i]?.name || ''}"?`)) return;
       state.badges.splice(i, 1); saveState(); renderPublic(); renderAdminTab('badges');
     }
+=======
+        icon: document.getElementById('nbIcon').value.trim() || 'fa-tag', status: document.getElementById('nbStatus').value
+      });
+      saveState(); renderAdminTab('badges'); showToast('Badge ditambahkan.');
+    }
+    function deleteBadgePreset(i) { state.badges.splice(i, 1); saveState(); renderAdminTab('badges'); }
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
 
     function toggleBuiltInSection(key) {
       state.sectionVisibility[key] = state.sectionVisibility[key] === false ? true : false;
@@ -4271,6 +5145,7 @@
     function saveCustomSection() {
       const title = document.getElementById('csTitle').value.trim();
       if (!title) return showToast('Judul section wajib diisi.');
+<<<<<<< HEAD
       const data = {
         title,
         bg: document.getElementById('csBg').value,
@@ -4310,12 +5185,26 @@
       if (editingSectionId === i) editingSectionId = null;
       saveState(); applyBrandingAndBg(); renderAdminTab('sections'); showToast('Section dihapus.');
     }
+=======
+      state.customSections.push({
+        title, bg: document.getElementById('csBg').value, align: document.getElementById('csAlign').value,
+        btnText: document.getElementById('csBtn').value.trim(), desc: document.getElementById('csDesc').value.trim(), visible: true
+      });
+      saveState(); applyBrandingAndBg(); renderAdminTab('sections'); showToast('Custom section ditambahkan.');
+    }
+    function duplicateCustomSection(i) { state.customSections.push({ ...state.customSections[i], title: state.customSections[i].title + ' (Copy)' }); saveState(); applyBrandingAndBg(); renderAdminTab('sections'); }
+    function toggleCustomSection(i) { state.customSections[i].visible = state.customSections[i].visible === false ? true : false; saveState(); applyBrandingAndBg(); renderAdminTab('sections'); }
+    function deleteCustomSection(i) { state.customSections.splice(i, 1); saveState(); applyBrandingAndBg(); renderAdminTab('sections'); }
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
 
     function saveHomeEditor() {
       state.branding.heroHeadline = document.getElementById('bHeroHeadline').value;
       state.branding.heroSubtitle = document.getElementById('bHeroSub').value;
+<<<<<<< HEAD
       state.branding.heroAlign = document.getElementById('bHeroAlign').value;
       state.branding.heroImagePos = document.getElementById('bHeroImgPos').value;
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       state.branding.heroImage = document.getElementById('bHeroImg').value.trim();
       saveState(); applyBrandingAndBg(); showToast('Homepage diperbarui.');
     }
@@ -4331,7 +5220,10 @@
     function saveAboutEditor() {
       state.about.heading = document.getElementById('abHeading').value;
       state.about.desc = document.getElementById('abDesc').value;
+<<<<<<< HEAD
       state.about.imagePos = document.getElementById('abImgPos').value;
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       state.about.image = document.getElementById('abImg').value.trim();
       saveState(); applyBrandingAndBg(); showToast('About Us diperbarui.');
     }
@@ -4348,20 +5240,28 @@
       state.branding.secondaryColor = document.getElementById('vpSecondary').value;
       state.branding.accentColor = document.getElementById('vpAccent').value;
       state.branding.bgColor = document.getElementById('vpBg').value;
+<<<<<<< HEAD
       state.branding.headingFont = document.getElementById('vpHeadingFont').value;
       state.branding.bodyFont = document.getElementById('vpBodyFont').value;
       state.branding.baseFontSize = Number(document.getElementById('vpFontSize').value || 16);
       saveState(); applyBrandingAndBg(); showToast('Tema & typography dipublikasikan.');
+=======
+      saveState(); applyBrandingAndBg(); showToast('Tema global dipublikasikan.');
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     }
     function saveBgSettings() {
       state.heroBg.image = document.getElementById('bgImg').value.trim();
       state.heroBg.position = document.getElementById('bgPos').value;
       state.heroBg.overlayOpacity = Number(document.getElementById('bgOp').value);
+<<<<<<< HEAD
       state.heroBg.useGradient = document.getElementById('bgUseGrad').checked;
       state.heroBg.gradStart = document.getElementById('bgGradStart').value;
       state.heroBg.gradEnd = document.getElementById('bgGradEnd').value;
       state.heroBg.gradAngle = Number(document.getElementById('bgGradAngle').value || 125);
       saveState(); applyBrandingAndBg(); showToast('Background & gradient disimpan.');
+=======
+      saveState(); applyBrandingAndBg(); showToast('Background disimpan.');
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     }
     function resetBgSettings() {
       state.heroBg = { ...DEFAULT_STATE.heroBg };
@@ -4369,13 +5269,17 @@
     }
     function saveBranding() {
       state.branding.storeName = document.getElementById('bStoreName').value.trim() || 'The Lucky Pao';
+<<<<<<< HEAD
       state.branding.storeTagline = document.getElementById('bStoreTag').value.trim() || 'Artisan Bakery';
       state.branding.logoImage = (document.getElementById('bLogoImg')?.value || '').trim();
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       state.branding.footerTagline = document.getElementById('bFooterTag').value;
       saveState(); applyBrandingAndBg(); showToast('Branding berhasil disimpan!');
     }
     function saveHeaderFooter() {
       state.branding.storeName = document.getElementById('hfName').value.trim() || 'The Lucky Pao';
+<<<<<<< HEAD
       state.branding.storeTagline = document.getElementById('hfSub').value.trim() || 'Artisan Bakery';
       state.branding.orderBtnText = document.getElementById('hfOrderBtn').value.trim() || 'Order Now';
       state.branding.copyright = document.getElementById('hfCopy').value.trim();
@@ -4397,6 +5301,17 @@
       document.getElementById('accUser').value = '';
       document.getElementById('accPass').value = '';
       showToast('Akun admin diperbarui.');
+=======
+      state.branding.copyright = document.getElementById('hfCopy').value.trim();
+      saveState(); applyBrandingAndBg(); showToast('Header & Footer disimpan.');
+    }
+    function saveAccount() {
+      const u = document.getElementById('accUser').value.trim();
+      const p = document.getElementById('accPass').value;
+      if (u) state.adminAuth.user = u;
+      if (p) state.adminAuth.pass = p;
+      saveState(); showToast('Akun admin diperbarui.');
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     }
     function exportJson() {
       const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
@@ -4404,6 +5319,7 @@
       a.href = URL.createObjectURL(blob);
       a.download = 'the-lucky-pao-backup.json';
       a.click();
+<<<<<<< HEAD
       URL.revokeObjectURL(a.href);
       showToast('Backup JSON diunduh.');
     }
@@ -4464,6 +5380,15 @@
         visibleLimit = 6;
         renderCatalog();
       });
+=======
+      showToast('Backup JSON diunduh.');
+    }
+
+    // Event Listeners
+    ['searchInput', 'rankFilter', 'flavorFilter', 'statusFilter', 'sortFilter'].forEach(id => {
+      document.getElementById(id).addEventListener('input', renderCatalog);
+      document.getElementById(id).addEventListener('change', renderCatalog);
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     });
     document.getElementById('clearFiltersBtn').addEventListener('click', () => {
       document.getElementById('searchInput').value = '';
@@ -4472,11 +5397,15 @@
       document.getElementById('statusFilter').value = '';
       document.getElementById('sortFilter').value = 'default';
       activeCat = 'all';
+<<<<<<< HEAD
       visibleLimit = 6;
+=======
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
       renderPublic();
     });
     document.getElementById('loadMoreBtn').addEventListener('click', () => { visibleLimit += 6; renderCatalog(); });
 
+<<<<<<< HEAD
     // Modal UX: close on backdrop click & Escape key
     document.querySelectorAll('.modal-backdrop').forEach(backdrop => {
       backdrop.addEventListener('click', (e) => {
@@ -4563,12 +5492,24 @@
         if (window.innerWidth > 960) toggleLivePreview(true);
         logActivity('Login Admin', 'Sesi admin dibuka');
         saveState();
+=======
+    document.getElementById('openAdminLoginBtn').addEventListener('click', () => openModal('loginModal'));
+    document.getElementById('loginForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const u = document.getElementById('loginUser').value.trim();
+      const p = document.getElementById('loginPass').value;
+      const auth = state.adminAuth || { user: 'admin', pass: 'LuckyPao2026' };
+      if (u === auth.user && p === auth.pass) {
+        closeModal('loginModal');
+        document.getElementById('adminOverlay').classList.add('open');
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
         renderAdminTab('overview');
       } else {
         showToast('Username atau password salah.');
       }
     });
     document.getElementById('logoutAdminBtn').addEventListener('click', () => {
+<<<<<<< HEAD
       logActivity('Logout Admin', 'Sesi admin ditutup');
       saveState();
       sessionStorage.removeItem('tlp_admin_session');
@@ -4580,6 +5521,9 @@
       if (window.location.hash === '#admin') {
         history.replaceState(null, '', window.location.pathname + window.location.search);
       }
+=======
+      document.getElementById('adminOverlay').classList.remove('open');
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
     });
     document.querySelectorAll('.admin-nav-btn[data-tab]').forEach(btn => {
       btn.addEventListener('click', () => renderAdminTab(btn.dataset.tab));
@@ -4593,6 +5537,7 @@
     });
     document.getElementById('backToTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
+<<<<<<< HEAD
     // Shopping Cart (localStorage persisted)
     const CART_KEY = 'the_lucky_pao_cart_v1';
     let cart = [];
@@ -4781,4 +5726,9 @@
   </script>
 </body>
 
+=======
+    renderPublic();
+  </script>
+</body>
+>>>>>>> 4fa04929f5dac419c21a886b7de59228248c420d
 </html>
