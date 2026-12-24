@@ -3243,23 +3243,24 @@
             : `<span class="product-price">${formatRp(p.price)}</span>`;
           const imgHtml = p.img ? `<img src="${escapeHtml(p.img)}" alt="${escapeHtml(p.name)}" loading="lazy" />` : `<i class="fa-solid fa-clover" style="font-size:2.8rem; opacity:0.35;"></i>`;
           const variantInfo = Array.isArray(p.variants) && p.variants.length ? `<div style="font-size:0.75rem; color:#6B7B70; margin-bottom:10px;"><i class="fa-solid fa-layer-group"></i> ${p.variants.length} varian tersedia</div>` : '';
+          const safeProdId = escapeHtml(String(p.id)).replace(/'/g, "\\'");
           return `
             <article class="product-card">
-              <div class="product-img-wrap" onclick="openDetail(${p.id})">
+              <div class="product-img-wrap" onclick="openDetail('${safeProdId}')">
                 ${badgeHtml}
                 ${discTagHtml}
                 ${imgHtml}
               </div>
               <div class="product-body">
                 <div class="product-cat">${escapeHtml(catObj ? catObj.name : p.cat)} &bull; ${escapeHtml(p.flavor)}</div>
-                <h3 class="product-name" onclick="openDetail(${p.id})">${escapeHtml(p.name)}</h3>
+                <h3 class="product-name" onclick="openDetail('${safeProdId}')">${escapeHtml(p.name)}</h3>
                 ${cs.showDesc !== false ? `<p class="product-desc">${escapeHtml(p.desc || '')}</p>` : ''}
                 ${variantInfo}
                 <div class="product-footer">
                   ${cs.showPrice !== false ? priceHtml : '<span></span>'}
                   <div class="product-footer-actions">
-                    ${p.status !== 'Sold Out' ? `<button type="button" class="btn-quick-add" onclick="quickAddToCart(${p.id})" title="Tambah ke Keranjang" aria-label="Tambah ${escapeHtml(p.name)} ke Keranjang"><i class="fa-solid fa-plus"></i></button>` : ''}
-                    <button class="btn btn-primary btn-sm" onclick="openDetail(${p.id})">Detail</button>
+                    ${p.status !== 'Sold Out' ? `<button type="button" class="btn-quick-add" onclick="quickAddToCart('${safeProdId}')" title="Tambah ke Keranjang" aria-label="Tambah ${escapeHtml(p.name)} ke Keranjang"><i class="fa-solid fa-plus"></i></button>` : ''}
+                    <button class="btn btn-primary btn-sm" onclick="openDetail('${safeProdId}')">Detail</button>
                   </div>
                 </div>
               </div>
@@ -3282,7 +3283,7 @@
     let selectedDetailVariant = '';
     let selectedDetailQty = 1;
     function updateDetailWaAndTotal(productId) {
-      const p = state.products.find(x => x.id === productId);
+      const p = state.products.find(x => String(x.id) === String(productId));
       if (!p) return;
       const disc = getProductDiscount(p);
       const unitPrice = disc ? disc.finalPrice : Number(p.price || 0);
@@ -3315,8 +3316,9 @@
     }
 
     function openDetail(id) {
-      const p = state.products.find(x => x.id === id);
+      const p = state.products.find(x => String(x.id) === String(id));
       if (!p) return;
+      const safeProdId = escapeHtml(String(p.id)).replace(/'/g, "\\'");
       const catObj = state.categories.find(c => c.id === p.cat);
       const variants = Array.isArray(p.variants) ? p.variants.filter(Boolean) : [];
       selectedDetailVariant = variants[0] || '';
@@ -3332,7 +3334,7 @@
       const variantsHtml = variants.length ? `
         <div style="font-size:0.8rem; font-weight:600; color:var(--primary); margin-top:8px;">Pilih Varian:</div>
         <div class="variant-list">
-          ${variants.map((v, i) => `<button type="button" class="variant-chip ${i === 0 ? 'active' : ''}" onclick="selectDetailVariant(this, '${escapeHtml(v).replace(/'/g, "\\'")}', ${p.id})">${escapeHtml(v)}</button>`).join('')}
+          ${variants.map((v, i) => `<button type="button" class="variant-chip ${i === 0 ? 'active' : ''}" onclick="selectDetailVariant(this, '${escapeHtml(v).replace(/'/g, "\\'")}', '${safeProdId}')">${escapeHtml(v)}</button>`).join('')}
         </div>
       ` : '';
       const soldOutNote = p.status === 'Sold Out' ? `<div style="background:#fee2e2; color:#b91c1c; padding:10px 12px; border-radius:10px; font-size:0.82rem; font-weight:600; margin-bottom:14px;"><i class="fa-solid fa-circle-xmark"></i> Produk ini sedang habis (Sold Out). Anda tetap dapat menanyakan jadwal restock via WhatsApp.</div>` : '';
@@ -3352,14 +3354,14 @@
             <div style="font-size:0.76rem; color:#6B7B70;">Subtotal: <strong id="detailSubtotalVal" style="color:var(--primary);">${formatRp(disc ? disc.finalPrice : p.price)}</strong></div>
           </div>
           <div class="qty-controls">
-            <button type="button" class="qty-btn" onclick="changeDetailQty(-1, ${p.id})" aria-label="Kurangi">&minus;</button>
+            <button type="button" class="qty-btn" onclick="changeDetailQty(-1, '${safeProdId}')" aria-label="Kurangi">&minus;</button>
             <span class="qty-val" id="detailQtyVal">1</span>
-            <button type="button" class="qty-btn" onclick="changeDetailQty(1, ${p.id})" aria-label="Tambah">+</button>
+            <button type="button" class="qty-btn" onclick="changeDetailQty(1, '${safeProdId}')" aria-label="Tambah">+</button>
           </div>
         </div>
         ${soldOutNote}
         <div class="detail-actions-row">
-          ${p.status !== 'Sold Out' ? `<button type="button" class="btn btn-sage" onclick="addDetailToCart(${p.id})" style="width:100%;"><i class="fa-solid fa-bag-shopping"></i> Tambah ke Keranjang</button>` : ''}
+          ${p.status !== 'Sold Out' ? `<button type="button" class="btn btn-sage" onclick="addDetailToCart('${safeProdId}')" style="width:100%;"><i class="fa-solid fa-bag-shopping"></i> Tambah ke Keranjang</button>` : ''}
           <a id="detailWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;${p.status === 'Sold Out' ? 'grid-column:1/-1;' : ''}"><i class="fa-brands fa-whatsapp"></i> ${p.status === 'Sold Out' ? 'Tanya Restock via WhatsApp' : 'Pesan via WhatsApp'}</a>
         </div>
       `;
@@ -3931,16 +3933,34 @@
           </div>
         `;
       } else if (tab === 'settings') {
+        const lastSync = state.lastFirebaseSync || 'Belum pernah disinkronkan';
         main.innerHTML = `
           <h1 class="font-serif" style="color:var(--primary); margin-bottom:16px;">Backup & Database</h1>
           <div class="admin-card">
+            <h3 style="margin-bottom:8px;"><i class="fa-solid fa-cloud-arrow-up"></i> Sync to Firebase Firestore</h3>
+            <p style="margin-bottom:10px; font-size:0.9rem;">Project ID: <code>catalog-product-the-lucky-pao</code> &bull; Koleksi: <code>products</code></p>
+            <p style="margin-bottom:14px; font-size:0.84rem; color:#546058;">Sinkronisasi terakhir: <strong id="fbLastSyncText">${escapeHtml(lastSync)}</strong></p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
+              <button class="btn btn-primary" id="fbPushBtn" onclick="syncAdminProductsToFirebase()"><i class="fa-solid fa-cloud-arrow-up"></i> Sync Produk ke Firebase</button>
+              <button class="btn btn-outline" id="fbPullBtn" onclick="pullAdminProductsFromFirebase()"><i class="fa-solid fa-cloud-arrow-down"></i> Ambil Ulang dari Firebase</button>
+            </div>
+            <label style="display:inline-flex; align-items:center; gap:8px; font-size:0.84rem; color:#546058; cursor:pointer;">
+              <input type="checkbox" id="fbRemoveDeleted" /> Hapus produk di Firebase yang sudah tidak ada di daftar lokal
+            </label>
+            <div id="fbSyncStatus" style="margin-top:10px; font-size:0.84rem;"></div>
+            <div class="security-warning" style="margin-top:14px; margin-bottom:0;">
+              <strong><i class="fa-solid fa-triangle-exclamation"></i> Catatan Keamanan Firestore</strong>
+              Penulisan langsung dari browser bergantung pada <strong>Firestore Security Rules</strong> di Firebase Console. Untuk produksi publik, jangan biarkan <code>allow write: if true;</code> terbuka permanen — gunakan Firebase Auth / backend server agar hanya admin yang bisa menulis.
+            </div>
+          </div>
+          <div class="admin-card">
             <h3 style="margin-bottom:8px;">Download Backup JSON</h3>
-            <p style="margin-bottom:14px; font-size:0.9rem;">Unduh cadangan data katalog dalam format JSON untuk disimpan atau migrasi ke backend seperti Supabase.</p>
+            <p style="margin-bottom:14px; font-size:0.9rem;">Unduh cadangan data katalog dalam format JSON untuk disimpan atau migrasi ke backend.</p>
             <button class="btn btn-primary" onclick="exportJson()"><i class="fa-solid fa-download"></i> Download Backup JSON</button>
           </div>
           <div class="admin-card">
             <h3 style="margin-bottom:8px;">Import / Restore Backup JSON</h3>
-            <p style="margin-bottogit initm:14px; font-size:0.9rem;">Pulihkan data produk, kategori, section, dan pengaturan dari file backup JSON sebelumnya.</p>
+            <p style="margin-bottom:14px; font-size:0.9rem;">Pulihkan data produk, kategori, section, dan pengaturan dari file backup JSON sebelumnya.</p>
             <input type="file" id="importJsonFile" accept="application/json,.json" onchange="importJson(this)" />
           </div>
         `;
@@ -4410,6 +4430,70 @@
       document.getElementById('accPass').value = '';
       showToast('Akun admin diperbarui.');
     }
+    async function syncAdminProductsToFirebase() {
+      if (typeof window.syncProductsToFirebase !== 'function') {
+        return showToast('Modul Firebase belum siap. Coba refresh halaman.');
+      }
+      const removeDeleted = Boolean(document.getElementById('fbRemoveDeleted')?.checked);
+      const confirmMsg = removeDeleted
+        ? `Sinkronkan ${state.products.length} produk ke Firebase Firestore dan HAPUS dokumen lama yang tidak ada di lokal?`
+        : `Sinkronkan ${state.products.length} produk ke Firebase Firestore?`;
+      if (!confirm(confirmMsg)) return;
+
+      const btn = document.getElementById('fbPushBtn');
+      const statusEl = document.getElementById('fbSyncStatus');
+      if (btn) btn.disabled = true;
+      if (statusEl) statusEl.innerHTML = '<span style="color:#546058;"><i class="fa-solid fa-spinner fa-spin"></i> Menyinkronkan ke Firestore...</span>';
+
+      try {
+        const res = await window.syncProductsToFirebase(state.products, { removeDeleted });
+        if (res && res.ok) {
+          state.lastFirebaseSync = new Date().toLocaleString('id-ID', { dateStyle: 'short', timeStyle: 'short' });
+          logActivity('Sync Firebase', `${res.count} produk dikirim ke Firestore${res.deleted ? ` (${res.deleted} dihapus)` : ''}`);
+          saveState();
+          const lastEl = document.getElementById('fbLastSyncText');
+          if (lastEl) lastEl.textContent = state.lastFirebaseSync;
+          if (statusEl) statusEl.innerHTML = `<span style="color:#166534; font-weight:600;"><i class="fa-solid fa-circle-check"></i> Berhasil: ${res.count} produk tersinkronkan${res.deleted ? `, ${res.deleted} produk lama dihapus` : ''}.</span>`;
+          showToast('Produk berhasil disinkronkan ke Firebase!');
+        } else {
+          const msg = (res && res.error) || 'Gagal menyinkronkan ke Firestore.';
+          if (statusEl) statusEl.innerHTML = `<span style="color:#b91c1c; font-weight:600;"><i class="fa-solid fa-circle-xmark"></i> ${escapeHtml(msg)}</span>`;
+          showToast('Sync Firebase gagal. Cek Firestore Rules / console.');
+        }
+      } catch (err) {
+        if (statusEl) statusEl.innerHTML = `<span style="color:#b91c1c; font-weight:600;"><i class="fa-solid fa-circle-xmark"></i> ${escapeHtml(err.message || String(err))}</span>`;
+        showToast('Terjadi kesalahan saat sync ke Firebase.');
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    }
+
+    async function pullAdminProductsFromFirebase() {
+      if (typeof window.loadLuckyPaoProducts !== 'function') {
+        return showToast('Modul Firebase belum siap.');
+      }
+      const btn = document.getElementById('fbPullBtn');
+      const statusEl = document.getElementById('fbSyncStatus');
+      if (btn) btn.disabled = true;
+      if (statusEl) statusEl.innerHTML = '<span style="color:#546058;"><i class="fa-solid fa-spinner fa-spin"></i> Mengambil data dari Firestore...</span>';
+      try {
+        const items = await window.loadLuckyPaoProducts();
+        if (Array.isArray(items) && items.length) {
+          logActivity('Pull Firebase', `${items.length} produk diambil dari Firestore`);
+          saveState();
+          if (statusEl) statusEl.innerHTML = `<span style="color:#166534; font-weight:600;"><i class="fa-solid fa-circle-check"></i> Berhasil memuat ${items.length} produk dari Firebase.</span>`;
+          showToast(`${items.length} produk dimuat dari Firebase.`);
+        } else {
+          if (statusEl) statusEl.innerHTML = '<span style="color:#92400e;">Koleksi <code>products</code> di Firebase masih kosong.</span>';
+          showToast('Koleksi products di Firebase masih kosong.');
+        }
+      } catch (err) {
+        if (statusEl) statusEl.innerHTML = `<span style="color:#b91c1c;">${escapeHtml(err.message || String(err))}</span>`;
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    }
+
     function exportJson() {
       const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
@@ -4636,7 +4720,7 @@
     }
 
     function addToCart(productId, variant, qty) {
-      const p = state.products.find(x => x.id === productId);
+      const p = state.products.find(x => String(x.id) === String(productId));
       if (!p) return;
       if (p.status === 'Sold Out') return showToast('Produk sedang Sold Out.');
       const disc = getProductDiscount(p);
@@ -4666,7 +4750,7 @@
     }
 
     function quickAddToCart(productId) {
-      const p = state.products.find(x => x.id === productId);
+      const p = state.products.find(x => String(x.id) === String(productId));
       if (!p) return;
       const defaultVar = Array.isArray(p.variants) && p.variants.length ? p.variants[0] : '';
       addToCart(productId, defaultVar, 1);
@@ -4788,8 +4872,136 @@
       updateCartWaLink();
     }
 
+    function syncFirestoreProducts(items) {
+      if (!Array.isArray(items) || !items.length) return;
+      state.products = items.map(item => ({
+        id: item.id,
+        name: item.name || 'Produk',
+        cat: item.cat || 'bakpao',
+        flavor: item.flavor || 'Original',
+        price: Number(item.price || 0),
+        status: item.available === false ? 'Sold Out' : (item.status || 'Available'),
+        visible: item.visible !== false,
+        badge: item.badge || (item.available === false ? 'Sold Out' : ''),
+        badgeBg: item.badgeBg || (item.available === false ? '#dc2626' : '#173D32'),
+        badgeColor: item.badgeColor || '#FFFFFF',
+        badgeIcon: item.badgeIcon || (item.available === false ? 'fa-circle-xmark' : 'fa-star'),
+        desc: item.desc || '',
+        img: item.img || '',
+        variants: Array.isArray(item.variants) ? item.variants : []
+      }));
+      renderPublic();
+      renderCart();
+    }
+
+    window.addEventListener('luckypao:products', (e) => {
+      syncFirestoreProducts(e.detail);
+    });
+    if (Array.isArray(window.luckyPaoProducts) && window.luckyPaoProducts.length) {
+      syncFirestoreProducts(window.luckyPaoProducts);
+    }
+
     renderPublic();
     renderCart();
+  </script>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
+    import { getFirestore, collection, getDocs, doc, setDoc, deleteDoc } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyCjriazxWHxmVv0VUjjEE7NNw0N20h_e90",
+      authDomain: "catalog-product-the-lucky-pao.firebaseapp.com",
+      projectId: "catalog-product-the-lucky-pao",
+      storageBucket: "catalog-product-the-lucky-pao.firebasestorage.app",
+      messagingSenderId: "443891726571",
+      appId: "1:443891726571:web:3cda7fa50746a02a74a6ae",
+      measurementId: "G-8ENPLRKVXS"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    async function loadLuckyPaoProducts() {
+      try {
+        const snapshot = await getDocs(collection(db, "products"));
+        const products = snapshot.docs.map((d) => {
+          const data = d.data() || {};
+          return {
+            id: d.id,
+            name: data.name || "",
+            price: Number(data.price || 0),
+            available: data.available !== false,
+            ...data
+          };
+        });
+        window.luckyPaoProducts = products;
+        window.dispatchEvent(new CustomEvent("luckypao:products", { detail: products }));
+        return products;
+      } catch (err) {
+        console.error("Gagal memuat produk dari Firestore:", err);
+        return window.luckyPaoProducts || [];
+      }
+    }
+
+    async function syncProductsToFirebase(products, options = {}) {
+      if (!Array.isArray(products)) {
+        return { ok: false, error: "Data produk tidak valid." };
+      }
+      try {
+        const colRef = collection(db, "products");
+        const localIds = new Set();
+        let count = 0;
+
+        for (const p of products) {
+          const docId = String(p.id || Date.now());
+          localIds.add(docId);
+          const payload = {
+            name: String(p.name || ""),
+            price: Number(p.price || 0),
+            available: p.status !== "Sold Out",
+            cat: p.cat || "bakpao",
+            flavor: p.flavor || "Original",
+            status: p.status || "Available",
+            visible: p.visible !== false,
+            badge: p.badge || "",
+            badgeBg: p.badgeBg || "#173D32",
+            badgeColor: p.badgeColor || "#FFFFFF",
+            badgeIcon: p.badgeIcon || "fa-star",
+            desc: p.desc || "",
+            img: p.img || "",
+            variants: Array.isArray(p.variants) ? p.variants : [],
+            updatedAt: new Date().toISOString()
+          };
+          await setDoc(doc(db, "products", docId), payload, { merge: true });
+          count++;
+        }
+
+        let deleted = 0;
+        if (options.removeDeleted) {
+          const existingSnap = await getDocs(colRef);
+          for (const d of existingSnap.docs) {
+            if (!localIds.has(d.id)) {
+              await deleteDoc(doc(db, "products", d.id));
+              deleted++;
+            }
+          }
+        }
+
+        await loadLuckyPaoProducts();
+        return { ok: true, count, deleted };
+      } catch (err) {
+        console.error("Gagal sync ke Firestore:", err);
+        const hint = err && err.code === "permission-denied"
+          ? "Izin ditolak (permission-denied). Periksa Firestore Security Rules di Firebase Console."
+          : (err && err.message) || "Gagal menulis ke Firestore.";
+        return { ok: false, error: hint };
+      }
+    }
+
+    window.loadLuckyPaoProducts = loadLuckyPaoProducts;
+    window.syncProductsToFirebase = syncProductsToFirebase;
+    loadLuckyPaoProducts();
   </script>
 </body>
 
